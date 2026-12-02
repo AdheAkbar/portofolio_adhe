@@ -5,7 +5,7 @@ const VIDEOS = [
   { file: 'intro-adhe-v2', title: 'Intro diri dalam tiga gaya', text: 'Satu nama, tiga rasa. Clean memunculkan “Adhe Akbar” dengan halus, Energetic memecah nama mengikuti hentakan musik, dan Cinematic menahannya sampai momen puncak. Penonton lalu diajak memilih versi favorit.' },
   { file: 'hermes-agent', title: 'AI yang “ngabarin duluan”', text: 'Memperkenalkan Hermes Agent dengan tiga tugas: memantau IHSG, membuat website, dan mencari lowongan kerja.' },
   { file: 'cleanyourtv', title: 'TV Android jadi kayak Apple TV', text: 'Teaser CleanYourTV: rekaman TV asli sebelum dan sesudah, daftar aplikasi bawaan dari log proses, dan ajakan di akhir.' },
-  { file: 'cpns-notebooklm', title: 'Belajar CPNS lebih efisien dengan NotebookLM', text: 'Materi TIU, TWK, dan TKP diunggah ke NotebookLM lalu dijadikan latihan: soal tanpa kunci, penjelasan yang bisa diminta lebih pelan, dan flashcard untuk mengulang kartu yang salah. Dibuat dengan Remotion: rekaman layar asli disorot satu per satu, kuis diskon dengan jeda tiga detik, dan takarir mengikuti ucapan.' },
+  { file: 'cpns-notebooklm', title: 'Belajar CPNS lebih efisien dengan NotebookLM', text: 'Materi TIU, TWK, dan TKP diunggah ke NotebookLM lalu dijadikan latihan: soal tanpa kunci, penjelasan yang bisa diminta lebih pelan, dan flashcard untuk TWK. Dibuat dengan Remotion: rekaman layar asli disorot satu per satu, kuis diskon dengan jeda tiga detik, dan takarir mengikuti ucapan.' },
   { file: 'konten-hari01-v2', title: 'Konten “Hari 01”', text: 'Modal sudah keluar Rp1.300.000, komisi masih Rp0. Cerita jujur hari pertama di dunia affiliate dari orang berlatar IT, lengkap dengan rencana unggah tiap hari, angka raksasa, grafis kardus, dan ajakan ikut memilih barang pertama.' },
 ];
 
