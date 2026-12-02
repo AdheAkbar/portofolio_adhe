@@ -20,7 +20,7 @@ const RESULTS: { title: string; text: string; items: [href: string, result: stri
     items: [
       ['#sinta-3-research', '18.869 ulasan diteliti', 'Komparasi Naive Bayes dan KNN, terbit di jurnal BITS 2026'],
       ['#github-showcase', 'Autofill MagangHub', 'Ekstensi Chrome untuk otomasi pengisian formulir'],
-      ['#karya-affiliate', 'Affiliate Script Studio', 'Aplikasi penyusun naskah video dengan pemeriksaan otomatis'],
+      ['#karya-affiliate', 'Aplikasi Penyusun Naskah Video', 'Dari tautan produk menjadi naskah video dengan pemeriksaan otomatis'],
       ['#pkm', 'Jelajah Quiz', 'Game edukasi untuk 60+ siswa sekolah dasar'],
     ],
     photo: EVIDENCE.quizIpa, crop: '',

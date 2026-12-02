@@ -111,14 +111,14 @@ export function GithubShowcaseSection() {
 
       <article id="karya-affiliate" ref={studio} className="tile studio" data-reveal="studio">
         <div>
-          <h3>Affiliate Script Studio</h3>
+          <h3>Aplikasi Penyusun Naskah Video</h3>
           <p className="studio-claim">Dari tautan produk menjadi <mark>naskah video siap rekam</mark></p>
-          <p className="mt-4 text-[1.0625rem] text-[#3b4a63]">Aplikasi penyusun naskah video affiliate untuk TikTok Shop dan Shopee Video. Setiap naskah diperiksa secara otomatis sebelum digunakan.</p>
+          <p className="mt-4 text-[1.0625rem] text-[#3b4a63]">Aplikasi penyusun naskah video promosi produk untuk TikTok Shop dan Shopee Video. Setiap naskah diperiksa secara otomatis sebelum digunakan.</p>
           <ul className="mt-6 grid gap-3">
             {GATES.map((t, i) => <li key={t} className="tick flex items-center gap-3 font-bold" style={idx(i)}><span className="grid size-7 shrink-0 place-items-center rounded-full bg-sun" aria-hidden="true"><Check size={17} strokeWidth={3} /></span>{t}</li>)}
           </ul>
           <Tech><p>Proyek pribadi: React, TypeScript, Express, Firebase, dan Zod, dengan model bahasa melalui gateway serta riset web. Kerangka awal dari Google AI Studio. Aplikasi internal untuk satu pengguna yang dijalankan secara lokal. Sebanyak 70 pengujian Vitest lulus pada 24 November 2026.</p></Tech>
-          <CodeLink name="Scripting-affiliate" title="Affiliate Script Studio" />
+          <CodeLink name="Scripting-affiliate" title="Aplikasi Penyusun Naskah Video" />
         </div>
         <figure>
           <ol className="pipe">{PIPE.map((t, i) => <li key={t} style={idx(i)}>{t}</li>)}</ol>

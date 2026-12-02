@@ -347,7 +347,7 @@ export const REPO_SNAPSHOT_DATE = '23 November 2026';
 const repo = (name: string, kind: RepoKind, language: string, pushed: string, description: string): Repo => ({ name, kind, language, pushed, description });
 
 export const REPOS: Repo[] = [
-  repo('Scripting-affiliate', 'pribadi', 'TypeScript', '2026-11-23', 'Affiliate Script Studio: penyusun naskah video affiliate dari tautan produk hingga teleprompter.'),
+  repo('Scripting-affiliate', 'pribadi', 'TypeScript', '2026-11-23', 'Aplikasi Penyusun Naskah Video: dari tautan produk hingga naskah siap rekam dan teleprompter.'),
   repo('Clipper', 'pribadi', 'Kotlin', '2026-11-11', 'Pembuat cuplikan video otomatis dengan Gemini.'),
   repo('portofolio_adhe', 'pribadi', 'TypeScript', '2026-11-04', 'Kode situs portofolio ini.'),
   repo('Portofolio-Adhe', 'pribadi', 'TypeScript', '2026-11-04', 'Repositori portofolio terpisah.'),
