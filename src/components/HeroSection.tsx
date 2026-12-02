@@ -10,7 +10,7 @@ const PORTRAIT: Photo = {
 
 const PROOFS = [
   { href: '#bappeda-publikasi', key: '30 konten', title: 'Publikasi BAPPEDA', text: 'Ide, naskah, dan suntingan' },
-  { href: '#konten-video', key: 'Remotion', title: 'Video motion graphic', text: 'Intro dan konten pendek' },
+  { href: '#konten-video', key: 'Remotion', title: 'Video motion graphic', text: 'Intro dan video edukasi teknologi' },
   { href: '#bappeda-talent', key: '6.000+', title: 'kali ditonton', text: 'Reel Lampung-In, talent dan editor' },
   { href: '#karya-affiliate', key: 'Naskah', title: 'Aplikasi naskah', text: 'Penyusun naskah video' },
   { href: '#kreatif-juara', key: 'Juara 1', title: 'Animasi 2D/3D', text: 'Karya tim, Expo 2025' },

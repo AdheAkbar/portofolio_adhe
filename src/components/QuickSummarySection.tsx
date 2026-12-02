@@ -7,8 +7,8 @@ const RESULTS: { title: string; text: string; items: [href: string, result: stri
     title: 'Konten, publikasi, dan komunikasi publik',
     text: 'Penulisan naskah, penyuntingan konten, peran di depan kamera, dan pelayanan pelanggan.',
     items: [
-      ['#konten-video', 'Remotion Edit', 'Intro tiga gaya dan konten pendek dengan takarir serta motion graphic'],
-      ['#bappeda-publikasi', 'Sekitar 30 konten publikasi', 'Ide, naskah, dan suntingan konten BAPPEDA Provinsi Lampung'],
+      ['#konten-video', 'Remotion Edit', 'Intro tiga gaya dan video edukasi teknologi dengan takarir serta motion graphic'],
+      ['#bappeda-publikasi', 'Lebih dari 30 konten publikasi', 'Ide, naskah, dan suntingan konten BAPPEDA Provinsi Lampung'],
       ['#bappeda-talent', '6.000+ kali ditonton', 'Reel Lampung-In di PPID BAPPEDA, sebagai talent dan editor'],
       ['#lita-global', 'Rating pelanggan 5,0', 'Pada tiga layanan di Lita Global'],
     ],

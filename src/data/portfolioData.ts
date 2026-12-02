@@ -54,7 +54,7 @@ export const CLAIMS = {
   riset: { text: '18.869 ulasan, Naive Bayes 88,5%, KNN 87,4%', where: 'sinta-3-research', basis: 'Artikel BITS Vol. 7 No. 4' },
   ekstensi: { text: 'Ekstensi Chrome pengisi formulir MagangHub', where: 'github-showcase', basis: 'Repositori Autofill_maganghub' },
   sop: { text: 'Review SOP dan notulensi rapat lintas bidang', where: 'bappeda', basis: 'CV, tanpa dokumen publik' },
-  publikasi: { text: 'Sekitar 30 konten publikasi campuran, termasuk 1 reel', where: 'bappeda', basis: 'CV' },
+  publikasi: { text: 'Lebih dari 30 konten publikasi campuran, termasuk 1 reel', where: 'bappeda', basis: 'CV' },
   talent: { text: 'Talent dan editor reel PPID BAPPEDA, 6.000+ tayangan', where: 'bappeda', basis: 'Tangkapan layar reel dan CV' },
   quiz: { text: 'Jelajah Quiz untuk 60+ siswa kelas 4–6', where: 'pkm', basis: 'CV' },
   lita: { text: 'Rating 5,0 pada tiga layanan', where: 'lita-global', basis: 'Tangkapan layar akun' },
@@ -272,7 +272,7 @@ export interface Experience {
 /** Riwayat untuk section CV, terbaru lebih dulu. Baris tanpa foto memakai ikon. */
 export const EXPERIENCES: Experience[] = [
   { id: 'r-pkm', year: '2025', period: 'September–Oktober 2025', headline: 'Pengembangan game edukasi untuk siswa sekolah dasar', org: 'SD Negeri 2 Bumisari, program PKM', role: 'Pengembang game dan pendamping literasi digital', result: '60+ siswa', href: '#pkm', photo: 'pkmKelas' },
-  { id: 'r-bappeda', year: '2025', period: 'Juli–September 2025', headline: 'Administrasi, pembakuan SOP, dan publikasi', org: 'BAPPEDA Provinsi Lampung', role: 'Magang administrasi IT, humas, dan konten digital', result: 'Sekitar 30 konten', href: '#bappeda', photo: 'bappedaCanva' },
+  { id: 'r-bappeda', year: '2025', period: 'Juli–September 2025', headline: 'Administrasi, pembakuan SOP, dan publikasi', org: 'BAPPEDA Provinsi Lampung', role: 'Magang administrasi IT, humas, dan konten digital', result: 'Lebih dari 30 konten', href: '#bappeda', photo: 'bappedaCanva' },
   { id: 'r-lita', year: '2024', period: 'September 2024–Agustus 2026', headline: 'Pelayanan pelanggan digital', org: 'Lita Global', role: 'Pekerja lepas layanan interaktif', result: 'Rating 5,0', href: '#lita-global', photo: 'litaUlasan' },
   { id: 'r-vaganza', year: '2024', period: 'September 2024', headline: 'Pengembangan situs promosi kawasan hunian', org: 'Vaganza Village dan Sinia Coffee, program PKM', role: 'Pengembang web dan branding digital', result: 'Situs promosi', href: '#pkm-vaganza' },
   { id: 'r-teman', year: '2023', period: 'Oktober 2023–Juni 2024', headline: 'Pendataan dan validasi penerima bantuan', org: 'Teman Baik Lampung', role: 'Petugas pendataan lapangan dan distribusi', result: 'Validasi data', href: '#field-operations' },
@@ -283,7 +283,7 @@ export const SKILL_GROUPS: { title: string; items: { tools: string; use: string 
   {
     title: 'Publikasi dan komunikasi', href: '#bappeda-publikasi', link: 'Lihat dokumentasi',
     items: [
-      { tools: 'CapCut, Remotion', use: 'Penyuntingan video pendek dan takarir' },
+      { tools: 'CapCut, Remotion', use: 'Penyuntingan video edukasi teknologi dan takarir' },
       { tools: 'Canva, Figma', use: 'Desain materi publikasi dan antarmuka' },
       { tools: 'Penulisan naskah dan on-camera', use: 'Penyampaian informasi kepada publik' },
     ],

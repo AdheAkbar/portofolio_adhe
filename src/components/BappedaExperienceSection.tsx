@@ -15,7 +15,7 @@ export function BappedaExperienceSection() {
   const { e, note } = GALLERY[active];
 
   return (
-    <Section id="bappeda" split facts={[['Hasil', 'Sekitar 30 konten publikasi'], ['Alat', 'CapCut dan Canva'], ['Periode', 'Juli–September 2025']]} title={<>Humas dan konten digital <mark>di BAPPEDA Provinsi Lampung</mark></>} lead="Magang Administrasi TI, Humas, dan Konten Digital pada Badan Perencanaan Pembangunan Daerah: dari ide konten, naskah, dan penyuntingan hingga dokumentasi kegiatan.">
+    <Section id="bappeda" split facts={[['Hasil', 'Lebih dari 30 konten publikasi'], ['Alat', 'CapCut dan Canva'], ['Periode', 'Juli–September 2025']]} title={<>Humas dan konten digital <mark>di BAPPEDA Provinsi Lampung</mark></>} lead="Magang Administrasi TI, Humas, dan Konten Digital pada Badan Perencanaan Pembangunan Daerah: dari ide konten, naskah, dan penyuntingan hingga dokumentasi kegiatan.">
       <div className="grid items-start gap-x-[min(5rem,5vw)] gap-y-16 lg:grid-cols-12">
         <div className="sheet-host lg:col-span-5 lg:pt-6" data-reveal="sheet">
           <div className="sheet">
@@ -31,7 +31,7 @@ export function BappedaExperienceSection() {
 
         <div id="bappeda-publikasi" className="lg:col-span-7" data-reveal>
           <h3>Publikasi dan dokumentasi</h3>
-          <p className="mt-2 max-w-[56ch] text-[1.125rem] text-[#3b4a63]">Menyusun ide konten dan naskah, lalu menyunting <b className="text-ink">sekitar 30 konten publikasi</b> dengan CapCut dan Canva, meliputi berita kegiatan, dokumentasi acara, dan satu reel Instagram.</p>
+          <p className="mt-2 max-w-[56ch] text-[1.125rem] text-[#3b4a63]">Menyusun ide konten dan naskah, lalu menyunting <b className="text-ink">lebih dari 30 konten publikasi</b> dengan CapCut dan Canva, meliputi berita kegiatan, dokumentasi acara, dan satu reel Instagram.</p>
           <figure className="mt-6">
             <div className="swap" key={e.id}>
               <EvidenceButton evidence={e} sizes="(min-width: 64rem) 44rem, 92vw" className={`aspect-[3/2] ${e.photo.width < 600 ? 'contain' : ''}`} />

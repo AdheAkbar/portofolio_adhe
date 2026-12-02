@@ -25,7 +25,7 @@ export function LitaGlobalSection() {
           <div className="bubble mine mt-4 ml-auto max-w-[38rem]" data-reveal>
             <p className="text-[1.125rem]">Pengalaman ini membentuk <b>kemampuan komunikasi, ketepatan respons, dan penanganan keluhan</b> secara profesional.</p>
           </div>
-          <p className="mt-6 max-w-[62ch] text-[#3b4a63]">Lita merupakan platform layanan hiburan dan percakapan daring. Berdasarkan CV, lebih dari 4.500 pesanan diselesaikan pada September 2024–Agustus 2026. Jumlah ulasan dan pesanan merupakan data yang berbeda.</p>
+          <p className="mt-6 max-w-[62ch] text-[#3b4a63]">Lita merupakan platform layanan hiburan dan percakapan daring. Lebih dari 4.500 pesanan diselesaikan pada September 2024–Agustus 2026. Jumlah ulasan dan pesanan merupakan data yang berbeda.</p>
         </div>
         <figure className="lg:col-span-4" data-reveal>
           <div className="mx-auto max-w-[19rem] rotate-2">
