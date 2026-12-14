@@ -1,5 +1,6 @@
 import { Suspense, useMemo, useRef, useState } from 'react';
 import { flushSync } from 'react-dom';
+import { AiContentSection } from './components/AiContentSection';
 import { BappedaExperienceSection } from './components/BappedaExperienceSection';
 import { CertificateVaultSection } from './components/CertificateVaultSection';
 import { ContactLoopingSection } from './components/ContactLoopingSection';
@@ -52,6 +53,7 @@ export default function App() {
         {/* Tiap Suspense dihidrasi terpisah supaya thread utama tidak terkunci lama. */}
         <Suspense><ProfileSection /></Suspense>
         <Suspense><QuickSummarySection /></Suspense>
+        <Suspense><AiContentSection /></Suspense>
         <Suspense><ContentVideoSection /></Suspense>
         <Suspense><BappedaExperienceSection /></Suspense>
         <Suspense><PublicSpeakingBrandingSection /></Suspense>

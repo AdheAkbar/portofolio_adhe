@@ -10,6 +10,7 @@ const PORTRAIT: Photo = {
 
 const PROOFS = [
   { href: '#bappeda-publikasi', key: '30 konten', title: 'Publikasi BAPPEDA', text: 'Ide, naskah, dan suntingan' },
+  { href: '#konten-ai', key: 'AI', title: 'Konten AI', text: 'Gemini, ChatGPT, Hermes, Claude' },
   { href: '#konten-video', key: 'Remotion', title: 'Video motion graphic', text: 'Intro dan video edukasi teknologi' },
   { href: '#bappeda-talent', key: '6.000+', title: 'kali ditonton', text: 'Reel Lampung-In, talent dan editor' },
   { href: '#karya-affiliate', key: 'Naskah', title: 'Aplikasi naskah', text: 'Penyusun naskah video' },
@@ -37,10 +38,10 @@ export function HeroSection() {
             </h1>
             <p className="hero-claim">Menyusun, memproduksi, dan menyebarkan <mark>konten informasi publik</mark> yang mudah dipahami.</p>
             <p className="hero-lead">
-              Pengalaman magang humas dan konten digital di BAPPEDA Provinsi Lampung: <b>menyusun ide dan naskah, menyunting konten publikasi, serta tampil sebagai talent</b>. Didukung latar belakang S1 Informatika.
+              Pengalaman magang humas dan konten digital di BAPPEDA Provinsi Lampung: <b>menyusun ide dan naskah, menyunting konten publikasi, serta tampil sebagai talent</b>. Memproduksi video promosi produk dan klip kampanye dengan AI generatif, dari prompt sampai pemeriksaan hasil. Didukung latar belakang S1 Informatika.
             </p>
             <div className="hero-cta">
-              <a className="btn bg-sun text-ink hover:bg-white" href="#konten-video">Lihat karya konten <ArrowDown size={18} aria-hidden="true" /></a>
+              <a className="btn bg-sun text-ink hover:bg-white" href="#konten-ai">Lihat karya konten <ArrowDown size={18} aria-hidden="true" /></a>
               <a className="btn btn-ghost" href={asset('assets/CV_M_Adhe_Akbar_ATS.pdf')} download="CV_M_Adhe_Akbar_ATS.pdf"><Download size={18} aria-hidden="true" /> Unduh CV</a>
             </div>
           </div>

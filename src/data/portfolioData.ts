@@ -11,6 +11,7 @@ export const SECTIONS: SectionMeta[] = [
   { id: 'hero', nav: 'Beranda' },
   { id: 'profil', nav: 'Profil', main: true },
   { id: 'ringkasan', nav: 'Hasil', main: true },
+  { id: 'konten-ai', nav: 'Konten AI', main: true },
   { id: 'konten-video', nav: 'Video', main: true },
   { id: 'bappeda', nav: 'Humas', main: true },
   { id: 'branding', nav: 'Komunikasi publik' },
