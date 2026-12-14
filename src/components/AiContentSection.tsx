@@ -7,7 +7,7 @@ const VIDEOS = [
   { file: 'ai-arcade-ugc', title: 'Satu video, dua hook', text: 'Rekaman UGC resmi dipakai utuh, ditambah takarir bertingkat dan B-roll. Dibuat dua versi teks pembuka untuk diuji di platform berbeda, dengan caption terpisah untuk TikTok, Reels, Shorts, dan X.' },
   { file: 'ai-affiliate-polo', title: 'Promosi produk: polo knit', text: 'Karakter AI dan kamarnya dibuat di Google Flow, dengan polo hitam bertekstur rib yang harus sama dengan foto penjual. Gambar awal diulang sekali sampai poni dan senyum cocok dengan referensi, lalu klip 7 dan 8 detik disambung jadi 15 detik.' },
   { file: 'ai-affiliate-linen', title: 'Promosi produk: kemeja linen', text: 'Gambar awal diulang tiga kali sampai poni, wajah, dan isi kamar cocok dengan referensi. Dua klip 8 detik lalu disambung jadi 15 detik, dan gerak tangan dicek dari frame 4 fps supaya tidak ada jari yang janggal.' },
-  { file: 'ai-affiliate-slingbag', title: 'Promosi produk: sling bag', text: 'Prompt menjaga tas tetap di dada dan tidak disentuh tangan, supaya bentuknya tidak berubah dari foto produk. Dua klip, 7 dan 8 detik, dengan model Omni 1.2 Flash dan total 45 kredit.' },
+  { file: 'ai-affiliate-slingbag', title: 'Promosi produk: sling bag', text: 'Prompt menjaga tas tetap di dada dan tidak disentuh tangan, supaya bentuknya tidak berubah dari foto produk. Dua klip, 7 dan 8 detik, dibuat dengan Omni 1.2 Flash lalu disambung jadi 15 detik.' },
 ];
 
 // Peran tiap AI dikonfirmasi Akbar, 14 Desember 2026.
