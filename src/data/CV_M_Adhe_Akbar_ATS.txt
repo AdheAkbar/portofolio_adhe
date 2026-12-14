@@ -16,6 +16,8 @@ AI Content Creator (Freelance)
 2023 – sekarang
 Memproduksi 8 video promosi produk TikTok berdurasi 15 detik dengan karakter AI di Google Flow (Nano Banana Pro
 untuk gambar, Omni 1.2 Flash untuk video), mulai dari riset produk tren sampai caption dan sampul.
+Meriset produk dan ide konten dengan Gemini dan ChatGPT, serta menguji alat dan model AI baru seperti Omni 1.2
+Flash dan Muse AI sebelum dipakai di alur produksi.
 Menulis prompt gambar dan video, lalu merevisinya per percobaan sampai wajah, rambut, produk, dan latar sama
 dengan referensi. Alasan setiap revisi dicatat di log QC supaya bisa dipakai lagi di video berikutnya.
 Memeriksa hasil AI sebelum tayang: gerak tangan dan bentuk produk dicek per frame (4 fps), warna produk
@@ -36,9 +38,9 @@ sebelum terbit.
 Menyunting sekitar 30 konten publikasi dengan CapCut dan Canva, serta menjadi talent sekaligus editor reel Lampung-
 In di akun PPID yang ditonton lebih dari 6.000 kali.
 AI YANG DIGUNAKAN & FUNGSINYA
-Gemini: ide konten, arahan visual, dan brainstorming; membedah brief kampanye klip Arcade; dipakai di aplikasi
-Clipper untuk memotong cuplikan video otomatis.
-ChatGPT: ide skrip, naskah, dan caption, termasuk untuk konten publikasi BAPPEDA.
+Gemini: riset produk, ide konten, arahan visual, dan brainstorming; membedah brief kampanye klip Arcade; dipakai di
+aplikasi Clipper untuk memotong cuplikan video otomatis.
+ChatGPT: riset produk dan konten, ide skrip, naskah, dan caption, termasuk untuk konten publikasi BAPPEDA.
 Hermes Agent: naskah konten otomatis dan analisis saham (memantau IHSG); prosesnya dijadikan video edukasi “AI
 yang ngabarin duluan”.
 Claude Code: eksekusi akhir: menyatukan hasil, edit video di Remotion, caption, dan pemeriksaan sebelum unggah.
@@ -46,13 +48,8 @@ Codex: riset produk tren dan penyusunan naskah video promosi produk.
 T3 Code: orchestrator yang menyatukan Codex dan Claude dalam satu alur pembuatan konten.
 Google Flow: narasi dan konten karakter AI untuk video affiliate (Nano Banana Pro, Omni 1.2 Flash), dipakai di 8 video
 promosi produk.
-PENGALAMAN LAINNYA
-Lita Global (platform layanan digital interaktif)
-Daring
-Mitra Layanan Pelanggan (Freelance)
-Sep 2024 – Agu 2026
-Menyelesaikan lebih dari 4.500 pesanan pelanggan secara mandiri dengan rating 5,0 dari 4.892 ulasan.
-Berkomunikasi langsung dengan pelanggan dan menjaga standar layanan secara konsisten.
+BAHASA
+Indonesia (penutur asli), Inggris (menengah).
 KEAHLIAN
 Produksi Konten: Remotion (editing video berbasis kode), CapCut, Canva, ffmpeg; naskah, caption, takarir, on-camera
 talent, public speaking
@@ -83,7 +80,13 @@ Sertifikat Kompetensi Jaringan Komputer dan Troubleshooting, LPBM Univ. Teknokra
 Sertifikat Kompetensi BNSP KKNI Level II, Teknisi Jaringan dan Sistem Komputer, LSP SMKN 1 Bandar Lampung (Jun
 2022).
 Pelatihan MikroTik, LPBM Univ. Teknokrat Indonesia (Mar – Apr 2025).
-PENGALAMAN LAPANGAN
+PENGALAMAN LAINNYA
+Lita Global (platform layanan digital interaktif)
+Daring
+Mitra Layanan Pelanggan (Freelance)
+Sep 2024 – Agu 2026
+Menyelesaikan lebih dari 4.500 pesanan pelanggan secara mandiri dengan rating 5,0 dari 4.892 ulasan.
+Berkomunikasi langsung dengan pelanggan dan menjaga standar layanan secara konsisten.
 Teman Baik Lampung
 Lampung
 Enumerator Data Lapangan & Staf Distribusi
@@ -99,5 +102,3 @@ Dompet Digital pada Google Play Store”, Jurnal BITS Vol. 7 No. 4, Maret 2026 (
 Menganalisis 18.869 ulasan DANA, OVO, DOKU, dan LinkAja: Naive Bayes unggul dengan akurasi 88,5% (KNN 87,4%)
 dan AUC 0,924, perbedaannya signifikan menurut uji McNemar (p = 0,0045), dan proses prediksinya 129 kali lebih
 cepat.
-BAHASA
-Indonesia (penutur asli), Inggris (menengah).
