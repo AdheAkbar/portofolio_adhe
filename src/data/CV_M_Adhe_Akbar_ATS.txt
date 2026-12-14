@@ -13,15 +13,17 @@ PENGALAMAN KONTEN & AI
 Konten Affiliate & Kampanye Clipping (akun media sosial pribadi)
 Daring
 AI Content Creator (Freelance)
-2025 – sekarang
+2023 – sekarang
 Memproduksi 8 video promosi produk TikTok berdurasi 15 detik dengan karakter AI di Google Flow (Nano Banana Pro
 untuk gambar, Omni 1.2 Flash untuk video), mulai dari riset produk tren sampai caption dan sampul.
 Menulis prompt gambar dan video, lalu merevisinya per percobaan sampai wajah, rambut, produk, dan latar sama
 dengan referensi. Alasan setiap revisi dicatat di log QC supaya bisa dipakai lagi di video berikutnya.
 Memeriksa hasil AI sebelum tayang: gerak tangan dan bentuk produk dicek per frame (4 fps), warna produk
 dicocokkan dengan foto penjual, angka ukuran hanya diambil dari listing, dan setiap video diberi label konten AI.
-Menekan biaya produksi dengan menyambung klip 7 dan 8 detik (45 kredit) alih-alih satu klip 15 detik (60 kredit), serta
-memakai ulang karakter dan latar untuk produk berikutnya.
+Menekan biaya produksi dengan menyambung dua klip pendek menjadi satu video 15 detik, serta memakai ulang
+karakter dan latar untuk produk berikutnya.
+Menjaga hasil AI tetap natural: gerak karakter dibatasi 3–4 aksi per 8 detik agar tidak kaku, dan naskah serta caption
+dibersihkan dari kata-kata klise khas AI sebelum publish.
 Menyunting klip kampanye clipping berbayar Arcade (9:16) di Remotion dari aset resmi brand. Brief dibedah dengan
 Gemini, setiap teks di layar dicocokkan dengan rekaman aslinya, lalu disiapkan dua varian hook serta caption untuk
 TikTok, Reels, Shorts, dan X dengan label #ad.
@@ -36,7 +38,7 @@ In di akun PPID yang ditonton lebih dari 6.000 kali.
 AI YANG DIGUNAKAN & FUNGSINYA
 Gemini: ide konten, arahan visual, dan brainstorming; membedah brief kampanye klip Arcade; dipakai di aplikasi
 Clipper untuk memotong cuplikan video otomatis.
-ChatGPT: ide skrip, naskah, dan caption; dipakai sejak magang humas di BAPPEDA.
+ChatGPT: ide skrip, naskah, dan caption, termasuk untuk konten publikasi BAPPEDA.
 Hermes Agent: naskah konten otomatis dan analisis saham (memantau IHSG); prosesnya dijadikan video edukasi “AI
 yang ngabarin duluan”.
 Claude Code: eksekusi akhir: menyatukan hasil, edit video di Remotion, caption, dan pemeriksaan sebelum unggah.
