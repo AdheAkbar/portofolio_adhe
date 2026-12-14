@@ -26,7 +26,7 @@ Menjaga hasil AI tetap natural: gerak karakter dibatasi 3–4 aksi per 8 detik a
 dibersihkan dari kata-kata klise khas AI sebelum publish.
 Menyunting klip kampanye clipping berbayar Arcade (9:16) di Remotion dari aset resmi brand. Brief dibedah dengan
 Gemini, setiap teks di layar dicocokkan dengan rekaman aslinya, lalu disiapkan dua varian hook serta caption untuk
-TikTok, Reels, Shorts, dan X dengan label #ad.
+TikTok, Reels, dan Shorts.
 BAPPEDA Provinsi Lampung
 Bandar Lampung
 Magang Administrasi TI, Humas & Konten Digital
