@@ -13,8 +13,8 @@ const VIDEOS = [
 // Peran tiap AI dikonfirmasi Akbar, 14 Desember 2026.
 const TOOLS = [
   ['Gemini', 'Ide konten, arahan visual, dan brainstorming.', 'Brief klip Arcade; aplikasi Clipper (cuplikan video otomatis)'],
-  ['ChatGPT', 'Ide skrip dan penulisan naskah konten.', 'Naskah video promosi produk'],
-  ['Hermes Agent', 'Otomasi naskah konten dan analisis saham.', 'Pantauan IHSG; video “AI yang ngabarin duluan”'],
+  ['ChatGPT', 'Ide skrip, naskah, dan caption.', 'Naskah video promosi produk; naskah dan caption publikasi BAPPEDA'],
+  ['Hermes Agent', 'Naskah konten otomatis dan analisis saham.', 'Pantauan IHSG; video “AI yang ngabarin duluan”'],
   ['Claude Code', 'Eksekusi akhir: menyatukan hasil, edit video, caption, dan pemeriksaan sebelum unggah.', 'Semua video di bawah, edit Remotion'],
   ['Codex', 'Riset produk tren dan penyusunan naskah.', 'Pemilihan produk untuk video promosi'],
   ['T3 Code', 'Orchestrator yang menyatukan Codex dan Claude dalam satu alur kerja.', 'Alur produksi konten AI'],

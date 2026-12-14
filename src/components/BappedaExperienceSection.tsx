@@ -31,7 +31,7 @@ export function BappedaExperienceSection() {
 
         <div id="bappeda-publikasi" className="lg:col-span-7" data-reveal>
           <h3>Publikasi dan dokumentasi</h3>
-          <p className="mt-2 max-w-[56ch] text-[1.125rem] text-[#3b4a63]">Menyusun ide konten dan naskah, lalu menyunting <b className="text-ink">lebih dari 30 konten publikasi</b> dengan CapCut dan Canva, meliputi berita kegiatan, dokumentasi acara, dan satu reel Instagram.</p>
+          <p className="mt-2 max-w-[56ch] text-[1.125rem] text-[#3b4a63]">Meliput kegiatan dan menulis naskah serta caption dengan bantuan ChatGPT, lalu menyunting <b className="text-ink">lebih dari 30 konten publikasi</b> dengan CapCut dan Canva, meliputi berita kegiatan, dokumentasi acara, dan satu reel Instagram.</p>
           <figure className="mt-6">
             <div className="swap" key={e.id}>
               <EvidenceButton evidence={e} sizes="(min-width: 64rem) 44rem, 92vw" className={`aspect-[3/2] ${e.photo.width < 600 ? 'contain' : ''}`} />

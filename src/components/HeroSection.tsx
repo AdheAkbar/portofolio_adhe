@@ -36,9 +36,9 @@ export function HeroSection() {
               <span className="hero-line"><span>M. Adhe</span></span>
               <span className="hero-line"><span>Akbar, S.Kom.</span></span>
             </h1>
-            <p className="hero-claim">Menyusun, memproduksi, dan menyebarkan <mark>konten informasi publik</mark> yang mudah dipahami.</p>
+            <p className="hero-claim">Memproduksi <mark>konten dengan AI generatif</mark>, dari ide dan naskah sampai video siap tayang.</p>
             <p className="hero-lead">
-              Pengalaman magang humas dan konten digital di BAPPEDA Provinsi Lampung: <b>menyusun ide dan naskah, menyunting konten publikasi, serta tampil sebagai talent</b>. Memproduksi video promosi produk dan klip kampanye dengan AI generatif, dari prompt sampai pemeriksaan hasil. Didukung latar belakang S1 Informatika.
+              Membuat video promosi produk dan klip kampanye berbayar dengan Gemini, ChatGPT, Hermes Agent, Claude, dan Google Flow, lalu memeriksa setiap hasil AI sebelum tayang. Sebelumnya magang humas di BAPPEDA Provinsi Lampung: <b>menulis naskah dan caption dengan ChatGPT, menyunting konten publikasi, serta tampil sebagai talent</b>. Lulusan S1 Informatika.
             </p>
             <div className="hero-cta">
               <a className="btn bg-sun text-ink hover:bg-white" href="#konten-ai">Lihat karya konten <ArrowDown size={18} aria-hidden="true" /></a>
