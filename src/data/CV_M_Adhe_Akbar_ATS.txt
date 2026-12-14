@@ -1,89 +1,102 @@
 M. ADHE AKBAR, S.Kom.
-Content Creator & Humas | Public Speaking & On-Camera Talent | Latar Belakang IT
-Bandar Lampung, Lampung | WhatsApp: +62 895-6365-71654 | Email: akbarade496@gmail.com
-LinkedIn: linkedin.com/in/madheakbar | GitHub: github.com/AdheAkbar | Portofolio: portofolioadhe.vercel.app
+AI Content Creator & Produksi Konten Digital
+Bandar Lampung, Lampung | +62 895-6365-71654 | akbarade496@gmail.com
+linkedin.com/in/madheakbar | github.com/AdheAkbar | portofolioadhe.vercel.app
 RINGKASAN
-Lulusan S1 Informatika (IPK 3,59, Cum Laude) dengan pengalaman humas di instansi pemerintah. Selama magang di
-BAPPEDA Provinsi Lampung, meliput rapat dan kegiatan dinas, lalu menulis, menyunting, dan mengunggah lebih
-dari 30 rilis dan konten di Instagram @bappeda_lampungprov. Tampil sebagai talent sekaligus editor di video
-promosi aplikasi Lampung-In (lebih dari 6.000 tayangan), video pariwisata Pesawaran bersama sponsor Hotel Akar,
-dan konten Jaya Bakery. Kemampuan menulis teruji lewat artikel jurnal terbit SINTA 3, dan latar belakang IT
-membantu mempercepat produksi, dari naskah sampai video berbasis kode dengan Remotion.
-PENDIDIKAN
-Universitas Teknokrat Indonesia – S1 Informatika (S.Kom.), IPK 3,59/4,00, Cum Laude Sep 2022 – Jul 2026
-SMK Negeri 1 Bandar Lampung – Teknik Komputer dan Jaringan (TKJ) Jul 2019 – Jun 2022
-PENGALAMAN KONTEN & HUMAS
-BAPPEDA Provinsi Lampung Bandar Lampung
-Magang Administrasi TI, Humas & Konten Digital Jul 2025 – Sep 2025
-Menjadi talent sekaligus editor video kolaborasi BAPPEDA dan Lampung-In yang mempromosikan aplikasi
-Lampung-In dari sudut pandang mahasiswa, ditayangkan sebagai reel Instagram PPID BAPPEDA dan ditonton
-lebih dari 6.000 kali.
-Meliput rapat, kegiatan, dan acara dinas (foto, video, dan bahan materi), lalu menulis rilis dan naskah konten
-untuk Instagram @bappeda_lampungprov; total lebih dari 30 rilis dan konten.
-Menyunting foto dan video dengan CapCut dan Canva, membuat desain banner, serta mengunggah postingan
-baru dan memperbarui postingan lama.
-Menjadi IT support rapat, mengelola surat masuk, mencatat notulensi, dan membantu memperbarui SOP.
-PUBLIC SPEAKING & ON-CAMERA TALENT
-Seleksi Brand Ambassador & Content Creator Jaya Bakery Bandar Lampung
-Top 15 Finalis Mei 2023 – Jun 2023
-Lolos tes tertulis, wawancara, dan uji public speaking hingga 15 besar; mengikuti photoshoot komersial dan
-workshop pembuatan konten.
-Tampil saat roadshow ke gerai, menyapa pelanggan di stan promo, dan membuat konten promosi Jaya Bakery,
-termasuk konten untuk sponsor Probeauty.
-Pemilihan Muli Mekhanai Kabupaten Pesawaran Pesawaran
-Finalis 2023
-Finalis pemilihan duta pariwisata dan budaya yang diselenggarakan Dinas Pariwisata dan Ekonomi Kreatif
-Kabupaten Pesawaran.
-Membuat dan tampil sebagai talent di video promosi pariwisata Hutan Mangrove Pesawaran dan Hotel Akar,
-sponsor kegiatan.
+Lulusan S1 Informatika (IPK 3,59, Cum Laude) yang memproduksi konten dengan AI generatif sejak November 2026: video
+promosi produk dengan karakter AI dari Google Flow dan klip kampanye berbayar Arcade yang disunting di Remotion. Ide
+dan arahan visual dimulai di Gemini, naskah ditulis dengan ChatGPT dan Hermes Agent, lalu Claude mengerjakan eksekusi
+akhir bersama Codex di T3 Code. Sebelum dipakai, setiap hasil AI dicek ke sumbernya, dari bentuk produk sampai angka
+di layar. Kebiasaan ini dimulai saat magang humas di BAPPEDA Provinsi Lampung, ketika menulis naskah dan caption
+dengan ChatGPT, menyunting sekitar 30 konten publikasi, dan menjadi talent sekaligus editor reel Lampung-In yang
+ditonton lebih dari 6.000 kali.
+PENGALAMAN KONTEN & AI
+Konten Affiliate & Kampanye Clipping (akun media sosial pribadi)
+Daring
+AI Content Creator (Freelance)
+Nov 2026 – sekarang
+Memproduksi 8 video promosi produk TikTok berdurasi 15 detik dengan karakter AI di Google Flow (Nano Banana Pro
+untuk gambar, Omni 1.2 Flash untuk video), mulai dari riset produk tren sampai caption dan sampul.
+Menulis prompt gambar dan video, lalu merevisinya per percobaan sampai wajah, rambut, produk, dan latar sama
+dengan referensi. Alasan setiap revisi dicatat di log QC supaya bisa dipakai lagi di video berikutnya.
+Memeriksa hasil AI sebelum tayang: gerak tangan dan bentuk produk dicek per frame (4 fps), warna produk
+dicocokkan dengan foto penjual, angka ukuran hanya diambil dari listing, dan setiap video diberi label konten AI.
+Menekan biaya produksi dengan menyambung klip 7 dan 8 detik (45 kredit) alih-alih satu klip 15 detik (60 kredit), serta
+memakai ulang karakter dan latar untuk produk berikutnya.
+Menyunting klip kampanye clipping berbayar Arcade (9:16) di Remotion dari aset resmi brand. Brief dibedah dengan
+Gemini, setiap teks di layar dicocokkan dengan rekaman aslinya, lalu disiapkan dua varian hook serta caption untuk
+TikTok, Reels, Shorts, dan X dengan label #ad.
+BAPPEDA Provinsi Lampung
+Bandar Lampung
+Magang Administrasi TI, Humas & Konten Digital
+Jul 2025 – Sep 2025
+Meliput kegiatan, lalu menulis naskah video dan caption konten publikasi dengan ChatGPT dan menyuntingnya
+sebelum terbit.
+Menyunting sekitar 30 konten publikasi dengan CapCut dan Canva, serta menjadi talent sekaligus editor reel Lampung-
+In di akun PPID yang ditonton lebih dari 6.000 kali.
+AI YANG DIGUNAKAN & FUNGSINYA
+Gemini: ide konten, arahan visual, dan brainstorming; membedah brief kampanye klip Arcade; dipakai di aplikasi
+Clipper untuk memotong cuplikan video otomatis.
+ChatGPT: ide skrip, naskah, dan caption; dipakai sejak magang humas di BAPPEDA.
+Hermes Agent: naskah konten otomatis dan analisis saham (memantau IHSG); prosesnya dijadikan video edukasi “AI
+yang ngabarin duluan”.
+Claude Code: eksekusi akhir: menyatukan hasil, edit video di Remotion, caption, dan pemeriksaan sebelum unggah.
+Codex: riset produk tren dan penyusunan naskah video promosi produk.
+T3 Code: orchestrator yang menyatukan Codex dan Claude dalam satu alur pembuatan konten.
+Google Flow: narasi dan konten karakter AI untuk video affiliate (Nano Banana Pro, Omni 1.2 Flash), dipakai di 8 video
+promosi produk.
 PENGALAMAN LAINNYA
-Lita Global (platform layanan digital interaktif) Daring
-Mitra Layanan Pelanggan (Freelance) Sep 2024 – Agu 2026
+Lita Global (platform layanan digital interaktif)
+Daring
+Mitra Layanan Pelanggan (Freelance)
+Sep 2024 – Agu 2026
 Menyelesaikan lebih dari 4.500 pesanan pelanggan secara mandiri dengan rating 5,0 dari 4.892 ulasan.
-Teman Baik Lampung Lampung
-Enumerator Data Lapangan & Staf Distribusi Okt 2023 – Jun 2024
-Memvalidasi sekitar 4.000 data penerima bantuan di Bandar Lampung, Lampung Selatan, dan Lampung Tengah.
-PT Sumatra Multimedia Solusi (Internet Service Provider) Bandar Lampung
-Magang IT Support, NOC & FOC (Praktik Kerja Lapangan SMK) Jun 2021 – Okt 2021
-Memasang jaringan untuk 4–6 pelanggan per minggu dan memantau koneksi pelanggan di NOC dengan Winbox
-(MikroTik).
-PROYEK KONTEN & APLIKASI
-Video Promosi Produk (Remotion, React): menulis naskah, tampil sebagai talent, dan mengedit video vertikal
-1080×1920 untuk TikTok Shop dan Shopee Video, lengkap dengan subtitle, grafis animasi, dan mixing audio.
-Aplikasi Penyusun Naskah Video (React, TypeScript, Express, Firebase): mengubah link produk TikTok Shop atau
-Shopee menjadi naskah video siap rekam: riset fakta produk, pilihan hook, naskah per adegan dengan arahan
-aksi, teleprompter, dan caption; lolos 70 pengujian otomatis (Vitest).
-Otomasi Naskah Konten (Hermes Agent): alur kerja AI untuk menyusun naskah video promosi sehingga
-pembuatan konten lebih mudah.
-Website Pencatatan Booking MUA (React, Express, Turso; website-mua.vercel.app): pencatatan booking dan
-paket makeup, pengingat otomatis H-3, H-1, dan H-0, dashboard pendapatan, serta ekspor laporan ke CSV/PDF.
-Sistem Menu & Kasir Kafe (PHP, MySQL): pemesanan per meja, manajemen menu, pembayaran QRIS, cetak
-struk, dan riwayat pesanan.
-Total 27 repositori publik di github.com/AdheAkbar.
+Berkomunikasi langsung dengan pelanggan dan menjaga standar layanan secara konsisten.
 KEAHLIAN
-Public Speaking & Talent: berbicara di depan umum, on-camera talent, presentasi, roadshow dan interaksi
-langsung dengan pelanggan
-Konten & Humas: penulisan rilis dan naskah, peliputan kegiatan (foto dan video), pengelolaan postingan media
-sosial, desain banner, naskah video promosi
-Editing & Desain: CapCut, Canva, Remotion (video berbasis React); sertifikat kompetensi Desain Grafis
-IT & Tools: Microsoft Office, troubleshooting hardware dan software, jaringan (MikroTik), PHP, JavaScript, React,
-Kotlin, Python, SQL, Git; AI tools (Claude Code, ChatGPT, Hermes Agent)
+Produksi Konten: Remotion (editing video berbasis kode), CapCut, Canva, ffmpeg; naskah, caption, takarir, on-camera
+talent, public speaking
+Pemrograman: PHP, JavaScript, TypeScript, React, Express, Kotlin (Jetpack Compose), Python, SQL (MySQL, Turso),
+Firebase, Git
+PENDIDIKAN
+Universitas Teknokrat Indonesia, S1 Informatika (S.Kom.), IPK 3,59/4,00, Cum Laude
+Sep 2022 – Jul 2026
+SMK Negeri 1 Bandar Lampung, Teknik Komputer dan Jaringan (TKJ)
+Jul 2019 – Jun 2022
+PROYEK APLIKASI & OTOMASI AI
+Affiliate Script Studio (React, TypeScript, Express, Firebase): pembuat naskah video TikTok Shop dan Shopee Video
+dengan validasi otomatis klaim produk; lolos 70 pengujian otomatis (Vitest).
+Clipper (Kotlin): aplikasi pembuat cuplikan video otomatis dengan Gemini.
+MagangHub Autofill (JavaScript, Chrome Extension MV3, PDF.js): ekstensi pengisi formulir profil magang dari sertifikat
+atau CV, termasuk dokumen hasil scan dengan model AI multimodal.
+Total 27 repositori publik di github.com/AdheAkbar.
+PUBLIC SPEAKING & REPRESENTASI
+Top 15 Finalis, Seleksi Brand Ambassador & Content Creator Jaya Bakery (Mei – Jun 2023): uji public speaking,
+photoshoot komersial, dan roadshow ke beberapa outlet.
+Finalis Pemilihan Muli Mekhanai Kabupaten Pesawaran (2023), duta pariwisata dan budaya; talent video promosi
+pariwisata di Hutan Mangrove Pesawaran dan Hotel Akar.
+Talent HopeManagement (2023) untuk kedua ajang tersebut, dengan fokus pada public speaking.
 SERTIFIKASI & PELATIHAN
 Sertifikat Kompetensi Desain Grafis, LPBM Univ. Teknokrat Indonesia (Jan 2026).
 Sertifikat Kompetensi Komputer Administrasi Perkantoran, LPBM Univ. Teknokrat Indonesia (Sep 2025).
 Sertifikat Kompetensi Jaringan Komputer dan Troubleshooting, LPBM Univ. Teknokrat Indonesia (Feb 2026).
+Sertifikat Kompetensi BNSP KKNI Level II, Teknisi Jaringan dan Sistem Komputer, LSP SMKN 1 Bandar Lampung (Jun
+2022).
 Pelatihan MikroTik, LPBM Univ. Teknokrat Indonesia (Mar – Apr 2025).
-Sertifikat Kompetensi BNSP KKNI Level II – Teknisi Jaringan dan Sistem Komputer, LSP SMKN 1 Bandar Lampung
-(Jun 2022).
+PENGALAMAN LAPANGAN
+Teman Baik Lampung
+Lampung
+Enumerator Data Lapangan & Staf Distribusi
+Okt 2023 – Jun 2024
+Memvalidasi sekitar 4.000 data penerima bantuan di Bandar Lampung, Lampung Selatan, dan Lampung Tengah lewat
+survei door-to-door dan aplikasi mobile.
+Berkoordinasi dengan tim lapangan agar bantuan tersalurkan tepat sasaran dan tepat waktu.
 PRESTASI & PUBLIKASI
-Teknokrat Academic Expo 2025: Juara 1 Animasi 2D/3D (Kelompok Pemula), Juara 2 Machine Learning (Python),
-Juara 3 AR/VR.
-Penulis pertama artikel “Komparasi Algoritma Naive Bayes dan K-Nearest Neighbor untuk Analisis Sentimen
-Pengguna Dompet Digital pada Google Play Store”, Jurnal BITS Vol. 7 No. 4, Maret 2026 (SINTA 3).
-PENGABDIAN MASYARAKAT
-Jelajah Quiz, PKM SD Negeri 2 Bumisari (Sep – Okt 2025): membuat game kuis edukasi 2D dengan Construct 3
-dan memfasilitasi sesi literasi digital untuk 60+ siswa kelas 4–6.
-PKM Vaganza Village & Sinia Coffee (Sep 2024): membuat dan men-deploy website promosi perumahan Vaganza
-Village serta mendukung program pemberdayaan digital di Sinia Coffee.
+Teknokrat Academic Expo 2025: Juara 1 Animasi 2D/3D (Kelompok Pemula), Juara 2 Machine Learning (Python), Juara
+3 AR/VR.
+Penulis pertama, “Komparasi Algoritma Naive Bayes dan K-Nearest Neighbor untuk Analisis Sentimen Pengguna
+Dompet Digital pada Google Play Store”, Jurnal BITS Vol. 7 No. 4, Maret 2026 (SINTA 3), DOI 10.47065/bits.v7i4.9285.
+Menganalisis 18.869 ulasan DANA, OVO, DOKU, dan LinkAja: Naive Bayes unggul dengan akurasi 88,5% (KNN 87,4%)
+dan AUC 0,924, perbedaannya signifikan menurut uji McNemar (p = 0,0045), dan proses prediksinya 129 kali lebih
+cepat.
 BAHASA
 Indonesia (penutur asli), Inggris (menengah).
