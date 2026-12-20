@@ -24,7 +24,7 @@ export function FieldOperationsSection() {
           </ol>
           <h3 className="mt-9">Enumerator data, Teman Baik Lampung</h3>
           <p className="mt-3 text-[#3b4a63]">Mengumpulkan data penerima manfaat dan <b className="text-ink">memastikan integritasnya sebelum bantuan didistribusikan</b>.</p>
-          <p className="meta mt-2">Oktober 2023–Juni 2024</p>
+          <p className="meta mt-2">Oktober 2023-Juni 2024</p>
         </article>
 
         <article className="tile bg-ink text-white" data-reveal="line">
@@ -40,7 +40,7 @@ export function FieldOperationsSection() {
           <ol className="grid gap-2 sm:hidden">{NODES.map(({ name }) => <li key={name} className="flex items-center gap-3 text-[1.125rem] font-bold"><span className="size-3 rounded-full bg-sun" aria-hidden="true" />{name}</li>)}</ol>
           <h3 className="mt-7">Teknisi IT dan jaringan, PT SMS</h3>
           <p className="mt-3 text-[#d5e0f0]">Melaksanakan magang SMK pada penyedia layanan internet, meliputi <b className="text-white">pemantauan jaringan, identifikasi gangguan, penyambungan kabel fiber, dan pemeliharaan perangkat</b>.</p>
-          <p className="mt-2 text-[0.9375rem] text-[#d5e0f0]">Sumatra Multimedia Solusi, Juni–Oktober 2021</p>
+          <p className="mt-2 text-[0.9375rem] text-[#d5e0f0]">Sumatra Multimedia Solusi, Juni-Oktober 2021</p>
           <div className="[&_.tech>summary]:text-white"><Tech label="Rincian teknis"><p className="text-[#d5e0f0]">Operasional NOC/FOC, pemantauan trafik, pengukuran redaman dengan OPM dan OTDR, fiber optic splicing, serta LAN/WAN dengan MikroTik.</p></Tech></div>
           <GoLink href="#sertifikat">Lihat sertifikat jaringan</GoLink>
         </article>

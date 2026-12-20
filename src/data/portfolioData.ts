@@ -9,24 +9,94 @@ export interface SectionMeta { id: string; nav: string; main?: boolean }
 /** Urutan cerita. Id sama dengan anchor versi lama agar tautan yang beredar tetap berfungsi. */
 export const SECTIONS: SectionMeta[] = [
   { id: 'hero', nav: 'Beranda' },
+  { id: 'belajar-skd', nav: 'CPNS', main: true },
   { id: 'profil', nav: 'Profil', main: true },
-  { id: 'ringkasan', nav: 'Hasil', main: true },
-  { id: 'konten-ai', nav: 'Konten AI', main: true },
-  { id: 'konten-video', nav: 'Video', main: true },
-  { id: 'bappeda', nav: 'Humas', main: true },
-  { id: 'branding', nav: 'Komunikasi publik' },
-  { id: 'kreatif-juara', nav: 'Penghargaan' },
+  { id: 'ringkasan', nav: 'Ringkasan' },
+  { id: 'hybrid-skillset', nav: 'Perangkat dan teknologi' },
+  { id: 'pengalaman', nav: 'Pengalaman', main: true },
+  { id: 'bappeda', nav: 'BAPPEDA' },
   { id: 'lita-global', nav: 'Pelayanan pelanggan' },
-  { id: 'github-showcase', nav: 'Aplikasi', main: true },
+  { id: 'branding', nav: 'Komunikasi publik' },
+  { id: 'field-operations', nav: 'Operasional lapangan' },
+  { id: 'github-showcase', nav: 'Proyek & riset', main: true },
   { id: 'sinta-3-research', nav: 'Penelitian' },
   { id: 'pkm', nav: 'Media pembelajaran' },
-  { id: 'field-operations', nav: 'Operasional lapangan' },
-  { id: 'hybrid-skillset', nav: 'Perangkat dan teknologi' },
-  { id: 'pendidikan', nav: 'Pendidikan dan data diri' },
+  { id: 'konten-ai', nav: 'Karya kreatif', main: true },
+  { id: 'konten-video', nav: 'Video' },
+  { id: 'kreatif-juara', nav: 'Penghargaan' },
+  { id: 'pendidikan', nav: 'Pendidikan', main: true },
   { id: 'sertifikat', nav: 'Sertifikat dan dokumen' },
-  { id: 'cv-lengkap', nav: 'Riwayat dan CV', main: true },
-  { id: 'kontak', nav: 'Kontak', main: true },
+  { id: 'cv-lengkap', nav: 'Ringkasan CV' },
+  { id: 'kontak', nav: 'Kontak' },
 ];
+
+export const CHAPTERS: Record<string, string> = {
+  profil: '01 / Profil & kompetensi',
+  pengalaman: '02 / Layanan, komunikasi & instansi',
+  'github-showcase': '03 / Perangkat lunak, data & riset',
+  'konten-ai': '04 / AI, video & multimedia',
+  pendidikan: '05 / Pendidikan & sertifikat',
+};
+
+// Dokumentasi dari mode demo Belajar SKD, tanpa data akun pribadi.
+export const SKD = {
+  site: 'https://cpns-website-4ecc.vercel.app/demo',
+  screens: [
+    { id: 'beranda', label: 'Beranda', detail: 'Peserta bisa melanjutkan modul terakhir dan melihat topik yang perlu dilatih dari satu halaman.' },
+    { id: 'modul', label: 'Modul', detail: 'Materi TWK, TIU, dan TKP disusun berurutan. Penanda kemajuan menunjukkan modul yang sudah selesai.' },
+    { id: 'latihan', label: 'Latihan', detail: 'Peserta bisa memilih soal baru, mengulang jawaban yang keliru, atau mencoba kuis campuran.' },
+    { id: 'simulasi', label: 'Simulasi CAT', detail: 'Paket simulasi berisi 110 soal dalam 100 menit. Server mencatat waktu, jawaban, dan skor peserta.' },
+    { id: 'formasi', label: 'Formasi', detail: 'Peserta dapat menyaring formasi berdasarkan wilayah dan jabatan, lalu membandingkan dua pilihan.' },
+  ],
+};
+
+export const METRICS = {
+  reviews: ['4.892', 'Ulasan di Lita Global', '#lita-global'],
+  rating: ['5,0', 'Rating tiga layanan', '#lita-global'],
+  data: ['18.869', 'Ulasan dalam riset', '#sinta-3-research'],
+  gpa: ['3,59', 'IPK, Cum Laude', '#pendidikan'],
+  students: ['60+', 'Siswa pengguna kuis', '#pkm'],
+  views: ['6.000+', 'Tayangan reel BAPPEDA', '#bappeda-talent'],
+  network: ['2021', 'Magang jaringan PT SMS', '#field-operations'],
+  training: ['2025', 'Pelatihan MikroTik', '#sertifikat'],
+  ml: ['88,5%', 'Akurasi Naive Bayes', '#sinta-3-research'],
+};
+
+export const LENSES = {
+  all: {
+    label: 'Semua Profil',
+    statement: 'Saya mengembangkan aplikasi web dan membuat konten digital, dengan pengalaman di layanan pelanggan dan dukungan IT.',
+    skills: 'Layanan pelanggan, dukungan IT, pengembangan web, analisis data, dan produksi video',
+    metrics: ['reviews', 'data', 'views', 'gpa'],
+    priority: ['r-bappeda', 'r-lita'],
+    target: '#ringkasan',
+  },
+  service: {
+    label: 'Perbankan & Layanan',
+    statement: 'Saya melayani pelanggan digital, memeriksa data penerima bantuan, dan menelaah SOP di BAPPEDA.',
+    skills: 'Komunikasi pelanggan, validasi data, administrasi perkantoran, dan dokumentasi prosedur',
+    metrics: ['rating', 'reviews', 'views', 'gpa'],
+    priority: ['r-lita', 'r-teman', 'r-bappeda'],
+    target: '#lita-global',
+  },
+  it: {
+    label: 'IT & Help Desk',
+    statement: 'Saat magang di PT SMS, saya memantau jaringan, menelusuri gangguan, dan merawat perangkat.',
+    skills: 'Pemantauan jaringan, identifikasi gangguan, penyambungan fiber optik, MikroTik, dan layanan pelanggan',
+    metrics: ['network', 'training', 'rating', 'gpa'],
+    priority: ['r-sms', 'r-lita', 'r-bappeda'],
+    target: '#field-operations',
+  },
+  data: {
+    label: 'Programming & Data',
+    statement: 'Saya mengembangkan Belajar SKD untuk peserta CPNS, membuat alat otomasi formulir, dan meneliti sentimen pengguna.',
+    skills: 'Pengembangan web dan Android, otomasi formulir, pengolahan data, dan klasifikasi sentimen',
+    metrics: ['data', 'ml', 'students', 'gpa'],
+    priority: ['r-pkm', 'r-vaganza', 'r-teman'],
+    target: '#belajar-skd',
+  },
+} as const;
+export type Lens = keyof typeof LENSES;
 
 export interface Photo {
   name: string; // public/assets/opt/<name>-<lebar>.webp
@@ -57,7 +127,7 @@ export const CLAIMS = {
   sop: { text: 'Review SOP dan notulensi rapat lintas bidang', where: 'bappeda', basis: 'CV, tanpa dokumen publik' },
   publikasi: { text: 'Lebih dari 30 konten publikasi campuran, termasuk 1 reel', where: 'bappeda', basis: 'CV' },
   talent: { text: 'Talent dan editor reel PPID BAPPEDA, 6.000+ tayangan', where: 'bappeda', basis: 'Tangkapan layar reel dan CV' },
-  quiz: { text: 'Jelajah Quiz untuk 60+ siswa kelas 4–6', where: 'pkm', basis: 'CV' },
+  quiz: { text: 'Jelajah Quiz untuk 60+ siswa kelas 4-6', where: 'pkm', basis: 'CV' },
   lita: { text: 'Rating 5,0 pada tiga layanan', where: 'lita-global', basis: 'Tangkapan layar akun' },
   litaOrder: { text: 'Lebih dari 4.500 order', where: 'lita-global', basis: 'CV, tanpa dasbor order' },
   jaringan: { text: 'Operasional NOC/FOC dan penyambungan fiber', where: 'field-operations', basis: 'CV' },
@@ -76,12 +146,12 @@ const ph = (name: string, widths: number[], width: number, height: number, alt: 
 export const EVIDENCE = {
   jurnal: {
     id: 'jurnal', type: 'artikel', title: 'Halaman pertama artikel BITS', source: 'jurnal_sinta3_paper.jpg', claimIds: ['riset'], date: '6 Maret 2026',
-    caption: 'Building of Informatics, Technology and Science, Vol. 7 No. 4, Maret 2026, halaman 2335–2348.',
+    caption: 'Building of Informatics, Technology and Science, Vol. 7 No. 4, Maret 2026, halaman 2335-2348.',
     photo: ph('jurnal', [640, 1200], 1786, 2526, 'Halaman pertama artikel komparasi Naive Bayes dan KNN di jurnal BITS, penulis M Adhe Akbar dan Fenty Ariany'),
   },
   pkmKelas: {
     id: 'pkmKelas', type: 'foto', title: 'Sesi kelas di SD Negeri 2 Bumisari', source: 'pkm_jelajah_quiz_2.jpg', claimIds: ['quiz'],
-    caption: 'Kegiatan PKM, September–Oktober 2025.',
+    caption: 'Kegiatan PKM, September-Oktober 2025.',
     photo: ph('pkm-kelas', [640, 1280], 1920, 2560, 'Dua mahasiswa beralmamater marun mendampingi siswa SD di ruang kelas pinus'),
   },
   pkmTim: {
@@ -176,7 +246,7 @@ export const EVIDENCE = {
   },
   pkmPraktik: {
     id: 'pkmPraktik', type: 'foto', title: 'Pendampingan siswa', source: 'pkm_jelajah_quiz_1.jpg', claimIds: ['quiz'],
-    caption: 'Kegiatan PKM di SD Negeri 2 Bumisari, September–Oktober 2025.',
+    caption: 'Kegiatan PKM di SD Negeri 2 Bumisari, September-Oktober 2025.',
     photo: ph('pkm-praktik', [640, 1280], 1920, 2560, 'Mahasiswa beralmamater marun mendampingi dua siswa SD di meja kelas berdinding hijau'),
   },
   wisuda: {
@@ -243,7 +313,7 @@ export const CONTACT = {
 
 export const RESEARCH = {
   title: 'Komparasi Algoritma Naive Bayes dan K-Nearest Neighbor untuk Analisis Sentimen Pengguna Dompet Digital pada Google Play Store',
-  journal: 'Building of Informatics, Technology and Science (BITS), Vol. 7 No. 4, Maret 2026, hlm. 2335–2348',
+  journal: 'Building of Informatics, Technology and Science (BITS), Vol. 7 No. 4, Maret 2026, hlm. 2335-2348',
   authors: 'M Adhe Akbar dan Fenty Ariany',
   articleUrl: 'https://ejurnal.seminar-id.com/index.php/bits/article/view/9285',
   doiUrl: 'https://doi.org/10.47065/bits.v7i4.9285',
@@ -272,12 +342,12 @@ export interface Experience {
 
 /** Riwayat untuk section CV, terbaru lebih dulu. Baris tanpa foto memakai ikon. */
 export const EXPERIENCES: Experience[] = [
-  { id: 'r-pkm', year: '2025', period: 'September–Oktober 2025', headline: 'Pengembangan game edukasi untuk siswa sekolah dasar', org: 'SD Negeri 2 Bumisari, program PKM', role: 'Pengembang game dan pendamping literasi digital', result: '60+ siswa', href: '#pkm', photo: 'pkmKelas' },
-  { id: 'r-bappeda', year: '2025', period: 'Juli–September 2025', headline: 'Administrasi, pembakuan SOP, dan publikasi', org: 'BAPPEDA Provinsi Lampung', role: 'Magang administrasi IT, humas, dan konten digital', result: 'Lebih dari 30 konten', href: '#bappeda', photo: 'bappedaCanva' },
-  { id: 'r-lita', year: '2024', period: 'September 2024–Agustus 2026', headline: 'Pelayanan pelanggan digital', org: 'Lita Global', role: 'Pekerja lepas layanan interaktif', result: 'Rating 5,0', href: '#lita-global', photo: 'litaUlasan' },
+  { id: 'r-pkm', year: '2025', period: 'September-Oktober 2025', headline: 'Pengembangan game edukasi untuk siswa sekolah dasar', org: 'SD Negeri 2 Bumisari, program PKM', role: 'Pengembang game dan pendamping literasi digital', result: '60+ siswa', href: '#pkm', photo: 'pkmKelas' },
+  { id: 'r-bappeda', year: '2025', period: 'Juli-September 2025', headline: 'Administrasi, pembakuan SOP, dan publikasi', org: 'BAPPEDA Provinsi Lampung', role: 'Magang administrasi IT, humas, dan konten digital', result: 'Lebih dari 30 konten', href: '#bappeda', photo: 'bappedaCanva' },
+  { id: 'r-lita', year: '2024', period: 'September 2024-Agustus 2026', headline: 'Pelayanan pelanggan digital', org: 'Lita Global', role: 'Pekerja lepas layanan interaktif', result: 'Rating 5,0', href: '#lita-global', photo: 'litaUlasan' },
   { id: 'r-vaganza', year: '2024', period: 'September 2024', headline: 'Pengembangan situs promosi kawasan hunian', org: 'Vaganza Village dan Sinia Coffee, program PKM', role: 'Pengembang web dan branding digital', result: 'Situs promosi', href: '#pkm-vaganza' },
-  { id: 'r-teman', year: '2023', period: 'Oktober 2023–Juni 2024', headline: 'Pendataan dan validasi penerima bantuan', org: 'Teman Baik Lampung', role: 'Petugas pendataan lapangan dan distribusi', result: 'Validasi data', href: '#field-operations' },
-  { id: 'r-sms', year: '2021', period: 'Juni–Oktober 2021', headline: 'Operasional jaringan dan dukungan IT', org: 'PT SMS (Sumatra Multimedia Solusi)', role: 'Magang SMK, teknisi IT dan jaringan', result: 'Jaringan fiber', href: '#field-operations' },
+  { id: 'r-teman', year: '2023', period: 'Oktober 2023-Juni 2024', headline: 'Pendataan dan validasi penerima bantuan', org: 'Teman Baik Lampung', role: 'Petugas pendataan lapangan dan distribusi', result: 'Validasi data', href: '#field-operations' },
+  { id: 'r-sms', year: '2021', period: 'Juni-Oktober 2021', headline: 'Operasional jaringan dan dukungan IT', org: 'PT SMS (Sumatra Multimedia Solusi)', role: 'Magang SMK, teknisi IT dan jaringan', result: 'Jaringan fiber', href: '#field-operations' },
 ];
 
 export const SKILL_GROUPS: { title: string; items: { tools: string; use: string }[]; href: string; link: string }[] = [

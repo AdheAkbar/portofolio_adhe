@@ -8,14 +8,14 @@ export function PkmCaseStudiesSection() {
       <div className="sunny sunny-grid">
         <div className="wrap sunny-text self-center py-16" data-reveal="mark">
           <h2 id="pkm-judul">Media pembelajaran digital <mark>untuk siswa sekolah dasar</mark></h2>
-          <p className="mt-6 max-w-[46ch] text-[clamp(1.0625rem,1rem+0.35vw,1.25rem)]">Saya mengembangkan game edukasi Jelajah Quiz dan bersama tim memfasilitasi literasi teknologi bagi <b>60+ siswa kelas 4–6</b> SD Negeri 2 Bumisari.</p>
+          <p className="mt-6 max-w-[46ch] text-[clamp(1.0625rem,1rem+0.35vw,1.25rem)]">Saya mengembangkan game edukasi Jelajah Quiz dan bersama tim memfasilitasi literasi teknologi bagi <b>60+ siswa kelas 4-6</b> SD Negeri 2 Bumisari.</p>
           <div className="mt-4 flex flex-col items-start"><EvidenceLink evidence={EVIDENCE.pkmTim}>Lihat dokumentasi kegiatan</EvidenceLink><OutLink href={repoUrl('Jelajah-quiz')!} label="Lihat kode sumber Jelajah Quiz di GitHub">Lihat kode sumber</OutLink></div>
         </div>
         <Img photo={EVIDENCE.pkmPraktik.photo} sizes="(min-width: 60rem) 46vw, 100vw" className="sunny-photo" />
       </div>
       <div className="sec" data-tone="canvas">
         <div className="wrap">
-          <Facts items={[['Peserta', '60+ siswa kelas 4–6'], ['Peran', 'Pengembang game dan fasilitator'], ['Periode', 'September–Oktober 2025']]} />
+          <Facts items={[['Peserta', '60+ siswa kelas 4-6'], ['Peran', 'Pengembang game dan fasilitator'], ['Periode', 'September-Oktober 2025']]} />
           <div className="grid items-center gap-x-[min(4rem,4vw)] gap-y-10 lg:grid-cols-12">
             <figure className="lg:col-span-7" data-reveal="quiz">
               <div className="relative"><EvidenceButton evidence={EVIDENCE.quizIpa} sizes="(min-width: 64rem) 46rem, 92vw" className="aspect-video" /><span className="answer" aria-hidden="true" /></div>

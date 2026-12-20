@@ -8,7 +8,7 @@ export function ContactLoopingSection() {
   const { state, copy } = useCopy();
   return (
     <>
-      <Section id="kontak" className="contact" title={<>Konten, publikasi, dan komunikasi <mark>dalam satu rangkaian karya</mark></>} lead="Video, publikasi instansi, peran di depan publik, dan karya digital pada halaman ini merangkum perjalanan saya dari Teknik Komputer dan Jaringan hingga Sarjana Informatika.">
+      <Section id="kontak" className="contact" title={<>Mari <mark>berdiskusi.</mark></>} lead="Untuk membahas posisi, jadwal wawancara, atau proyek, silakan hubungi saya melalui email atau WhatsApp.">
         <div className="flex flex-wrap items-center gap-3">
           <a className="btn bg-sun text-ink hover:bg-white" href={`mailto:${CONTACT.email}`}><Mail size={18} aria-hidden="true" /> {CONTACT.email}</a>
           <a className="btn btn-ghost" href={CONTACT.whatsappUrl} target="_blank" rel="noreferrer"><MessageCircle size={18} aria-hidden="true" /> WhatsApp<span className="sr-only"> (tab baru)</span></a>
@@ -23,7 +23,7 @@ export function ContactLoopingSection() {
       </Section>
       <footer className="contact border-t border-white/20">
         <div className="wrap flex flex-wrap items-center justify-between gap-x-8 gap-y-2 py-5">
-          <p className="text-[0.9375rem]">M. Adhe Akbar, S.Kom. Bandar Lampung. Diperbarui November 2026.</p>
+          <p className="text-[0.9375rem]">M. Adhe Akbar, S.Kom. Bandar Lampung. Diperbarui Desember 2026.</p>
           <a className="link" href="#hero">Kembali ke atas <ArrowUp aria-hidden="true" /></a>
         </div>
       </footer>

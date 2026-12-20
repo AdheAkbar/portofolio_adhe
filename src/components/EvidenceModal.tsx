@@ -1,11 +1,14 @@
 import { useEffect, useState, type Ref } from 'react';
 import { ArrowUpRight, ZoomIn, ZoomOut } from 'lucide-react';
-import { CLAIMS, type Evidence } from '../data/portfolioData';
+import { CLAIMS, EVIDENCE, DOCUMENTS, type Evidence } from '../data/portfolioData';
 import { asset } from '../lib/asset';
 import { Dialog } from './Dialog';
 import { Img } from './Img';
 
-export function EvidenceModal({ ref, evidence }: { ref: Ref<HTMLDialogElement>; evidence: Evidence | null }) {
+const archive = [...new Map([...Object.values(EVIDENCE), ...DOCUMENTS.map(d => d.evidence)]
+  .map(item => [item.id, item])).values()];
+
+export function EvidenceModal({ ref, evidence, onChange }: { onChange: (e: Evidence) => void; ref: Ref<HTMLDialogElement>; evidence: Evidence | null }) {
   const [zoom, setZoom] = useState(false);
   const [failed, setFailed] = useState(false);
   useEffect(() => {
@@ -13,8 +16,11 @@ export function EvidenceModal({ ref, evidence }: { ref: Ref<HTMLDialogElement>; 
     setFailed(false);
   }, [evidence]);
 
+  const index = archive.findIndex(item => item.id === evidence?.id);
+  const step = (delta: number) => onChange(archive[(index + delta + archive.length) % archive.length]);
+
   return (
-    <Dialog ref={ref} titleId="judul-bukti" title={evidence?.title ?? 'Bukti'}>
+    <Dialog ref={ref} onStep={step} titleId="judul-bukti" title={evidence?.title ?? 'Bukti'}>
       {evidence && (
         <>
           <div className="min-h-0 flex-1 overflow-auto bg-canvas p-3 sm:p-5" tabIndex={0} role="group" aria-label="Gambar bukti">
@@ -34,7 +40,12 @@ export function EvidenceModal({ ref, evidence }: { ref: Ref<HTMLDialogElement>; 
               </div>
             )}
           </div>
-          <div className="shrink-0 border-t border-hair px-5 py-3">
+          <div className="max-h-[42dvh] shrink-0 overflow-auto border-t border-hair px-5 py-3">
+            <div className="flex flex-wrap items-center gap-x-4">
+              <button className="link" type="button" onClick={() => step(-1)}>Sebelumnya</button>
+              <span className="meta">{index + 1} / {archive.length}</span>
+              <button className="link" type="button" onClick={() => step(1)}>Berikutnya</button>
+            </div>
             <p className="meta max-w-[72ch]">
               {evidence.caption} {evidence.status}
               {evidence.claimIds.length > 0 && <> Mendukung: {evidence.claimIds.map((id) => CLAIMS[id].text).join('; ')}.</>}

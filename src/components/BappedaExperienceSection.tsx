@@ -15,7 +15,7 @@ export function BappedaExperienceSection() {
   const { e, note } = GALLERY[active];
 
   return (
-    <Section id="bappeda" split facts={[['Hasil', 'Lebih dari 30 konten publikasi'], ['Alat', 'CapCut dan Canva'], ['Periode', 'Juli–September 2025']]} title={<>Humas dan konten digital <mark>di BAPPEDA Provinsi Lampung</mark></>} lead="Magang Administrasi TI, Humas, dan Konten Digital pada Badan Perencanaan Pembangunan Daerah: dari ide konten, naskah, dan penyuntingan hingga dokumentasi kegiatan.">
+    <Section id="bappeda" split facts={[['Hasil', 'Lebih dari 30 konten publikasi'], ['Alat', 'CapCut dan Canva'], ['Periode', 'Juli-September 2025']]} title={<>Humas dan konten digital <mark>di BAPPEDA Provinsi Lampung</mark></>} lead="Magang Administrasi TI, Humas, dan Konten Digital pada Badan Perencanaan Pembangunan Daerah: dari ide konten, naskah, dan penyuntingan hingga dokumentasi kegiatan.">
       <div className="grid items-start gap-x-[min(5rem,5vw)] gap-y-16 lg:grid-cols-12">
         <div className="sheet-host lg:col-span-5 lg:pt-6" data-reveal="sheet">
           <div className="sheet">

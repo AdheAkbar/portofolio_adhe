@@ -89,6 +89,15 @@
         ],
         "createdAt": "2026-11-24T03:47:21.236Z",
         "reason": "false positive: Img component sets src in Img.tsx; verify-behavior.py asserts every image loads"
+      },
+      {
+        "rule": "broken-image",
+        "value": "*",
+        "files": [
+          "src/components/QuickSummarySection.tsx"
+        ],
+        "createdAt": "2026-12-20T03:32:41.900Z",
+        "reason": "agent triage: L61 img src is a dynamic asset('assets/' + preview) expression, not empty or placeholder"
       }
     ]
   }

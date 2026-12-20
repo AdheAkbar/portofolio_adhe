@@ -1,6 +1,6 @@
 import { createContext, useContext, type CSSProperties, type ReactNode } from 'react';
 import { ArrowRight, ArrowUpRight, ChevronDown, Maximize2 } from 'lucide-react';
-import type { Evidence } from '../data/portfolioData';
+import { CHAPTERS, type Evidence, type Lens } from '../data/portfolioData';
 import { Img } from '../components/Img';
 
 /** Aksi bersama: membuka bukti dan membuka CV. */
@@ -9,10 +9,14 @@ export const Ui = createContext<{ openEvidence: (e: Evidence) => void; openCv: (
 });
 export const useUi = () => useContext(Ui);
 
-const THREADS = {
-  kanan: 'M-20 30 C260 30 300 150 620 110 S1120 10 1460 120',
-  kiri: 'M1460 40 C1180 20 1060 160 760 120 S240 20 -20 130',
-};
+export const Focus = createContext<{ lens: Lens; select: (lens: Lens) => void }>({ lens: 'all', select: () => {} });
+export const useFocus = () => useContext(Focus);
+
+export function Chapter({ id }: { id: string }) {
+  return CHAPTERS[id] && (
+    <div className="chapter" data-reveal="chapter"><span>{CHAPTERS[id]}</span></div>
+  );
+}
 
 /** Fakta kunci: hal pertama yang perlu ditangkap pembaca dari sebuah bagian. */
 export const Facts = ({ items }: { items: [label: string, value: string][] }) => (
@@ -21,15 +25,13 @@ export const Facts = ({ items }: { items: [label: string, value: string][] }) =>
   </dl>
 );
 
-export function Section({ id, title, lead, facts, tone, split, thread, className = '', children }: {
-  id: string; title: ReactNode; lead?: ReactNode; facts?: [string, string][]; tone?: 'canvas' | 'sky'; split?: boolean; thread?: keyof typeof THREADS; className?: string; children: ReactNode;
+export function Section({ id, title, lead, facts, tone, split, className = '', children }: {
+  id: string; title: ReactNode; lead?: ReactNode; facts?: [string, string][]; tone?: 'canvas' | 'sky'; split?: boolean; className?: string; children: ReactNode;
 }) {
   return (
-    <>
-    {/* Di luar section karena content-visibility memotong isi yang melewati tepinya. */}
-    {thread && <div className="thread-host" aria-hidden="true"><svg className="thread" data-reveal="thread" viewBox="0 0 1440 170" preserveAspectRatio="none"><path pathLength="1" d={THREADS[thread]} /></svg></div>}
     <section id={id} data-tone={tone} aria-labelledby={`${id}-judul`} className={`sec ${className}`}>
       <div className="wrap">
+        <Chapter id={id} />
         <div className={`sec-head ${split ? 'split' : ''}`} data-reveal="mark">
           <h2 id={`${id}-judul`}>{title}</h2>
           {lead && <p>{lead}</p>}
@@ -38,7 +40,6 @@ export function Section({ id, title, lead, facts, tone, split, thread, className
         {children}
       </div>
     </section>
-    </>
   );
 }
 

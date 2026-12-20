@@ -13,7 +13,7 @@ PENGALAMAN KONTEN & AI
 Konten Affiliate & Kampanye Clipping (akun media sosial pribadi)
 Daring
 AI Content Creator (Freelance)
-2023 – sekarang
+2023 - sekarang
 Memproduksi 8 video promosi produk TikTok berdurasi 15 detik dengan karakter AI di Google Flow (Nano Banana Pro
 untuk gambar, Omni 1.2 Flash untuk video), mulai dari riset produk tren sampai caption dan sampul.
 Meriset produk dan ide konten dengan Gemini dan ChatGPT, serta menguji alat dan model AI baru seperti Omni 1.2
@@ -24,7 +24,7 @@ Memeriksa hasil AI sebelum tayang: gerak tangan dan bentuk produk dicek per fram
 dicocokkan dengan foto penjual, angka ukuran hanya diambil dari listing, dan setiap video diberi label konten AI.
 Menekan biaya produksi dengan menyambung dua klip pendek menjadi satu video 15 detik, serta memakai ulang
 karakter dan latar untuk produk berikutnya.
-Menjaga hasil AI tetap natural: gerak karakter dibatasi 3–4 aksi per 8 detik agar tidak kaku, dan naskah serta caption
+Menjaga hasil AI tetap natural: gerak karakter dibatasi 3-4 aksi per 8 detik agar tidak kaku, dan naskah serta caption
 dibersihkan dari kata-kata klise khas AI sebelum publish.
 Menyunting klip kampanye clipping berbayar Arcade (9:16) di Remotion dari aset resmi brand. Brief dibedah dengan
 Gemini, setiap teks di layar dicocokkan dengan rekaman aslinya, lalu disiapkan dua varian hook serta caption untuk
@@ -32,7 +32,7 @@ TikTok, Reels, dan Shorts.
 BAPPEDA Provinsi Lampung
 Bandar Lampung
 Magang Administrasi TI, Humas & Konten Digital
-Jul 2025 – Sep 2025
+Jul 2025 - Sep 2025
 Meliput kegiatan, lalu menulis naskah video dan caption konten publikasi dengan ChatGPT dan menyuntingnya
 sebelum terbit.
 Menyunting sekitar 30 konten publikasi dengan CapCut dan Canva, serta menjadi talent sekaligus editor reel Lampung-
@@ -57,9 +57,9 @@ Pemrograman: PHP, JavaScript, TypeScript, React, Express, Kotlin (Jetpack Compos
 Firebase, Git
 PENDIDIKAN
 Universitas Teknokrat Indonesia, S1 Informatika (S.Kom.), IPK 3,59/4,00, Cum Laude
-Sep 2022 – Jul 2026
+Sep 2022 - Jul 2026
 SMK Negeri 1 Bandar Lampung, Teknik Komputer dan Jaringan (TKJ)
-Jul 2019 – Jun 2022
+Jul 2019 - Jun 2022
 PROYEK APLIKASI & OTOMASI AI
 Affiliate Script Studio (React, TypeScript, Express, Firebase): pembuat naskah video TikTok Shop dan Shopee Video
 dengan validasi otomatis klaim produk; lolos 70 pengujian otomatis (Vitest).
@@ -68,7 +68,7 @@ MagangHub Autofill (JavaScript, Chrome Extension MV3, PDF.js): ekstensi pengisi 
 atau CV, termasuk dokumen hasil scan dengan model AI multimodal.
 Total 27 repositori publik di github.com/AdheAkbar.
 PUBLIC SPEAKING & REPRESENTASI
-Top 15 Finalis, Seleksi Brand Ambassador & Content Creator Jaya Bakery (Mei – Jun 2023): uji public speaking,
+Top 15 Finalis, Seleksi Brand Ambassador & Content Creator Jaya Bakery (Mei - Jun 2023): uji public speaking,
 photoshoot komersial, dan roadshow ke beberapa outlet.
 Finalis Pemilihan Muli Mekhanai Kabupaten Pesawaran (2023), duta pariwisata dan budaya; talent video promosi
 pariwisata di Hutan Mangrove Pesawaran dan Hotel Akar.
@@ -79,18 +79,18 @@ Sertifikat Kompetensi Komputer Administrasi Perkantoran, LPBM Univ. Teknokrat In
 Sertifikat Kompetensi Jaringan Komputer dan Troubleshooting, LPBM Univ. Teknokrat Indonesia (Feb 2026).
 Sertifikat Kompetensi BNSP KKNI Level II, Teknisi Jaringan dan Sistem Komputer, LSP SMKN 1 Bandar Lampung (Jun
 2022).
-Pelatihan MikroTik, LPBM Univ. Teknokrat Indonesia (Mar – Apr 2025).
+Pelatihan MikroTik, LPBM Univ. Teknokrat Indonesia (Mar - Apr 2025).
 PENGALAMAN LAINNYA
 Lita Global (platform layanan digital interaktif)
 Daring
 Mitra Layanan Pelanggan (Freelance)
-Sep 2024 – Agu 2026
+Sep 2024 - Agu 2026
 Menyelesaikan lebih dari 4.500 pesanan pelanggan secara mandiri dengan rating 5,0 dari 4.892 ulasan.
 Berkomunikasi langsung dengan pelanggan dan menjaga standar layanan secara konsisten.
 Teman Baik Lampung
 Lampung
 Enumerator Data Lapangan & Staf Distribusi
-Okt 2023 – Jun 2024
+Okt 2023 - Jun 2024
 Memvalidasi sekitar 4.000 data penerima bantuan di Bandar Lampung, Lampung Selatan, dan Lampung Tengah lewat
 survei door-to-door dan aplikasi mobile.
 Berkoordinasi dengan tim lapangan agar bantuan tersalurkan tepat sasaran dan tepat waktu.

@@ -18,11 +18,15 @@ export function CvModal({ ref, opened }: { ref: Ref<HTMLDialogElement>; opened: 
   const { state, copy } = useCopy();
 
   return (
-    <Dialog ref={ref} titleId="judul-cv" title="CV M. Adhe Akbar" className="h-[calc(100dvh-1.5rem)]">
+    <Dialog ref={ref} onStep={() => {
+      const next = tab === 'pdf' ? 'teks' : 'pdf';
+      setTab(next);
+      document.getElementById('format-' + next)?.focus();
+    }} titleId="judul-cv" title="CV M. Adhe Akbar" className="h-[calc(100dvh-1.5rem)]">
       <div className="flex shrink-0 flex-wrap items-center justify-between gap-x-6 gap-y-2 border-b border-hair px-5 py-3">
         <div role="group" aria-label="Format CV" className="flex gap-2">
           {TABS.map(({ id, label }) => (
-            <button key={id} type="button" className="chip" aria-pressed={tab === id} onClick={() => setTab(id)}>
+            <button id={'format-' + id} key={id} type="button" className="chip" aria-pressed={tab === id} onClick={() => setTab(id)}>
               {label}
             </button>
           ))}
@@ -40,7 +44,7 @@ export function CvModal({ ref, opened }: { ref: Ref<HTMLDialogElement>; opened: 
       {tab === 'pdf' ? (
         <div className="flex min-h-0 flex-1 flex-col bg-canvas">
           {opened && navigator.pdfViewerEnabled !== false ? (
-            <iframe src={`${PDF_URL}#navpanes=0&view=FitH`} title="Pratinjau CV M. Adhe Akbar" className="min-h-0 w-full flex-1 border-0" />
+            <iframe tabIndex={-1} src={`${PDF_URL}#navpanes=0&view=FitH`} title="Pratinjau CV M. Adhe Akbar" className="min-h-0 w-full flex-1 border-0" />
           ) : (
             <p className="m-auto max-w-[36ch] p-6 text-center text-fog">
               Peramban ini tidak menampilkan PDF di dalam halaman. Gunakan Unduh PDF atau Buka di tab baru.

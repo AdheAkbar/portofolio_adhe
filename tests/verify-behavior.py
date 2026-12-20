@@ -18,7 +18,7 @@ server = http.server.ThreadingHTTPServer(('127.0.0.1', 0), functools.partial(Qui
 threading.Thread(target=server.serve_forever, daemon=True).start()
 URL = f'http://127.0.0.1:{server.server_port}/'
 WIDTHS = [(320, 640), (360, 800), (390, 844), (768, 1024), (1024, 768), (1440, 900)]
-MAIN = ['profil', 'ringkasan', 'github-showcase', 'bappeda', 'cv-lengkap', 'kontak']
+MAIN = ['belajar-skd', 'profil', 'pengalaman', 'github-showcase', 'konten-ai', 'pendidikan', 'kontak']
 
 
 def open_page(browser, width, height, **context):
@@ -89,10 +89,17 @@ def check_dialog(page, trigger, dialog):
     expect(dialog).to_be_visible()
     assert page.evaluate('!!document.activeElement.closest("dialog[open]")'), 'fokus awal harus di dialog'
     assert overflow_y(page) == 'hidden'
+    title = dialog.locator('h2').inner_text()
+    page.keyboard.press('ArrowRight')
+    if 'CV' in title:
+        expect(dialog.get_by_role('button', name='Teks ATS')).to_have_attribute('aria-pressed', 'true')
+    else:
+        expect(dialog.locator('h2')).not_to_have_text(title)
+    page.keyboard.press('ArrowLeft')
+    expect(dialog.locator('h2')).to_have_text(title)
     for _ in range(12):
         page.keyboard.press('Tab')
-        # Dialog native boleh melepas fokus ke antarmuka peramban (body), bukan ke halaman di belakangnya.
-        assert page.evaluate('document.activeElement === document.body || !!document.activeElement.closest("dialog[open]")')
+        assert page.evaluate('!!document.activeElement.closest("dialog[open]")')
     dialog.get_by_role('button', name='Tutup dialog').focus()
     page.keyboard.press('Escape')
     expect(dialog).to_be_hidden()
@@ -103,7 +110,7 @@ def check_dialog(page, trigger, dialog):
 def check_nav(page, width):
     for section in MAIN:
         if width >= 1024:
-            page.locator(f'header nav[aria-label="Navigasi utama"] a[href="#{section}"]').click()
+            page.locator(f'header a:not(#daftar-isi a)[href="#{section}"]').click()
         else:
             page.get_by_role('button', name='Isi halaman').click()
             page.locator(f'#daftar-isi a[href="#{section}"]').click()
@@ -121,7 +128,8 @@ def check_toc_keyboard(page):
     button.focus()
     page.keyboard.press('Enter')
     expect(page.locator('#daftar-isi')).to_be_visible()
-    assert page.locator('#daftar-isi a').count() == 17
+    assert page.locator('#daftar-isi a').count() == 20
+    assert page.locator('#daftar-isi a').evaluate_all('links => links.every(a => document.querySelectorAll(a.hash).length === 1)')
     page.keyboard.press('Tab')
     assert page.evaluate('!!document.activeElement.closest("#daftar-isi")')
     page.keyboard.press('Escape')
@@ -129,9 +137,41 @@ def check_toc_keyboard(page):
     expect(button).to_be_focused()
 
 
+def check_skd(page):
+    expect(page.locator('h1')).to_have_text('M. Adhe Akbar')
+    assert page.locator('h1').evaluate('e => e.offsetHeight < 1.5 * parseFloat(getComputedStyle(e).lineHeight)')
+    expect(page.locator('.project-flag')).to_have_attribute('href', '#belajar-skd')
+    gallery = page.locator('#belajar-skd')
+    expect(gallery.get_by_role('link', name='Buka situs CPNS')).to_have_attribute('href', 'https://cpns-website-4ecc.vercel.app/demo')
+    for i, name in enumerate(['beranda', 'modul', 'latihan', 'simulasi', 'formasi']):
+        gallery.locator('.tour-tabs button').nth(i).click()
+        for selector, prefix in [('.skd-phone', 'hp-'), ('.skd-screen', '')]:
+            img = gallery.locator(selector + ' img')
+            expect(img).to_have_attribute('src', f'./assets/skd-{prefix}{name}.png')
+            page.wait_for_function('s => document.querySelector(s).naturalWidth > 0', arg=selector + ' img')
+    gallery.locator('.skd-phone').click()
+    dialog = gallery.locator('dialog')
+    expect(dialog).to_be_visible()
+    page.keyboard.press('ArrowRight')
+    expect(dialog.locator('h2')).to_contain_text('Beranda')
+    dialog.get_by_text('Lihat desktop').click()
+    expect(dialog.locator('img')).to_have_attribute('src', './assets/skd-beranda.png')
+    page.keyboard.press('Escape')
+    expect(dialog).to_be_hidden()
+    expect(gallery.locator('.skd-phone')).to_be_focused()
+
+
 def check_results(page):
+    expect(page.locator('.hero-cta a').first).to_have_text('Project unggulan')
+    expect(page.locator('.hero-cta a').first).to_have_attribute('href', '#belajar-skd')
+    fields = page.locator('#peta-posisi input')
+    fields.first.focus()
+    for category, count in [('aplikasi', 5), ('operasional', 3), ('publikasi', 5)]:
+        page.keyboard.press('ArrowRight')
+        expect(page.locator('#peta-posisi .result:visible')).to_have_id('hasil-' + category)
+        expect(page.locator('#peta-posisi .result:visible li')).to_have_count(count)
     links = page.locator('#peta-posisi li a')
-    assert links.count() == 11, links.count()
+    assert links.count() == 13, links.count()
     for link in links.all():
         assert page.locator(link.get_attribute('href')).count() == 1, link.get_attribute('href')
     expect(page.locator('#peta-posisi').get_by_role('button', name='Semua')).to_have_count(0)
@@ -151,6 +191,7 @@ def check_filters(page):
 
 
 def check_gallery(page):
+    page.locator('.entry summary', has_text='BAPPEDA').click()
     buttons = page.get_by_role('group', name='Pilih dokumentasi').get_by_role('button')
     buttons.nth(1).click()
     expect(page.locator('#bappeda-publikasi figcaption')).to_contain_text('dipublikasikan')
@@ -208,9 +249,13 @@ with sync_playwright() as p:
         ctx, page, problems = open_page(browser, width, height)
         check_layout(page, width)
         check_images(page, width)
+        portraits = page.evaluate("performance.getEntriesByType('resource').filter(e => e.name.includes('/potret-jas-')).map(e => e.name)")
+        assert len(set(portraits)) == 1, portraits
         check_nav(page, width)
+        expect(page.locator('header .progress')).not_to_have_css('transform', 'matrix(0, 0, 0, 1, 0, 0)')
         check_toc_keyboard(page)
         check_results(page)
+        check_skd(page)
         check_filters(page)
         check_gallery(page)
         check_marquee(page)
@@ -239,8 +284,32 @@ with sync_playwright() as p:
     assert state == {'reveal': False, 'hidden': 0, 'smooth': 'auto', 'running': 0}, state
     page.evaluate('document.querySelectorAll("details").forEach(d => d.open = true)')
     check_contrast(page, 'semua disclosure terbuka')
+    for label, job, metric in [('IT & Help Desk', 'r-sms', '2021'), ('Programming & Data', 'r-pkm', '18.869'), ('Perbankan & Layanan', 'r-lita', '5,0'), ('Semua Profil', 'r-bappeda', '4.892')]:
+        page.get_by_role('group', name='Fokus profil').get_by_role('button', name=label).click()
+        expected_group = {'r-sms': 'operasional', 'r-pkm': 'aplikasi'}.get(job, 'publikasi')
+        expect(page.locator('#peta-posisi .result:visible')).to_have_id('hasil-' + expected_group)
+        expect(page.locator('#cv-lengkap ol li').first).to_have_attribute('id', job)
+        expect(page.locator('#hero .proofs strong').first).to_have_text(metric)
+        expect(page.locator('#hero .proofs a')).to_have_count(4)
+        expect(page.locator('.entry')).to_have_count(4)
+        check_layout(page, label)
+    page.evaluate('Object.defineProperty(navigator, "clipboard", { configurable: true, value: { writeText: t => { window.copied = t; return Promise.resolve(); } } })')
+    page.get_by_role('button', name='Salin Ringkasan Profil').click()
+    expect(page.locator('#cv-lengkap [role=status]')).to_contain_text('tersalin')
+    assert page.locator('.hero-claim').inner_text() in page.evaluate('window.copied')
     ctx.close()
     print('ok reduced motion dan kontras')
+
+    ctx, page, errors = open_page(browser, 768, 900)
+    page.get_by_role('button', name='IT & Help Desk').click()
+    result = page.locator('#peta-posisi .result').first
+    result.scroll_into_view_if_needed()
+    expect(result).to_have_css('opacity', '1')
+    expect(page.locator('#peta-posisi')).to_have_css('opacity', '1')
+    expect(result.locator('li').first).to_contain_text('Jaringan fiber optik')
+    assert not errors, errors
+    ctx.close()
+    print('ok pergantian fokus dengan animasi')
 
     # Klik pertama terjadi sebelum React aktif: tidak boleh hilang.
     ctx = browser.new_context(viewport={'width': 390, 'height': 844})

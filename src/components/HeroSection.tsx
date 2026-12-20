@@ -1,62 +1,58 @@
-import { ArrowDown, Download } from 'lucide-react';
-import type { Photo } from '../data/portfolioData';
+import { ArrowDownRight, Download, MapPin } from 'lucide-react';
+import { useFocus } from '../lib/ui';
+import { PillSwitch } from './PillSwitch';
+import { LENSES, METRICS, type Lens, type Photo } from '../data/portfolioData';
 import { asset } from '../lib/asset';
 import { Img } from './Img';
 
 const PORTRAIT: Photo = {
-  name: 'potret-lepas', widths: [420, 560, 720, 960], width: 1024, height: 1536,
-  alt: 'Potret formal M. Adhe Akbar mengenakan jas hitam, kemeja putih, dan dasi',
+  name: 'potret-jas', widths: [480, 680, 960], width: 960, height: 1200,
+  alt: 'M. Adhe Akbar mengenakan jas biru tua di taman',
 };
 
-const PROOFS = [
-  { href: '#bappeda-publikasi', key: '30 konten', title: 'Publikasi BAPPEDA', text: 'Ide, naskah, dan suntingan' },
-  { href: '#konten-ai', key: 'AI', title: 'Konten AI', text: 'Gemini, ChatGPT, Hermes, Claude' },
-  { href: '#konten-video', key: 'Remotion', title: 'Video motion graphic', text: 'Intro dan video edukasi teknologi' },
-  { href: '#bappeda-talent', key: '6.000+', title: 'kali ditonton', text: 'Reel Lampung-In, talent dan editor' },
-  { href: '#karya-affiliate', key: 'Naskah', title: 'Aplikasi naskah', text: 'Penyusun naskah video' },
-  { href: '#kreatif-juara', key: 'Juara 1', title: 'Animasi 2D/3D', text: 'Karya tim, Expo 2025' },
-  { href: '#branding', key: 'Finalis', title: 'Muli Mekhanai', text: 'Duta wisata Pesawaran' },
-  { href: '#branding', key: '4.000+', title: 'tayangan konten', text: 'Finalis Brand Ambassador Jaya Bakery' },
-  { href: '#lita-global', key: '4.892', title: 'ulasan pelanggan', text: 'Rating 5,0 di Lita Global' },
-  { href: '#sinta-3-research', key: '18.869', title: 'ulasan diteliti', text: 'Terbit di jurnal BITS, 2026' },
-  { href: '#pendidikan', key: '3,59', title: 'IPK, Cum Laude', text: 'S1 Informatika' },
-];
+const OPTIONS = (Object.keys(LENSES) as Lens[]).map(id => ({ id, label: LENSES[id].label }));
 
 export function HeroSection() {
+  const { lens, select } = useFocus();
+  const view = LENSES[lens];
   return (
     <section id="hero" aria-labelledby="hero-judul" className="hero">
-      <div className="hero-stage">
-        <div className="hero-plane" aria-hidden="true" />
-        <svg className="hero-orbit" viewBox="0 0 600 600" aria-hidden="true">
-          <path pathLength="1" d="M40 560 C-20 260 150 40 350 60 S620 300 540 560" />
-        </svg>
-        <div className="wrap hero-grid">
-          <div className="hero-text">
-            <h1 id="hero-judul">
-              <span className="hero-line"><span>M. Adhe</span></span>
-              <span className="hero-line"><span>Akbar, S.Kom.</span></span>
-            </h1>
-            <p className="hero-claim">Memproduksi <mark>konten dengan AI generatif</mark>, dari ide dan naskah sampai video siap tayang.</p>
-            <p className="hero-lead">
-              Membuat video promosi produk dan klip kampanye berbayar dengan Gemini, ChatGPT, Hermes Agent, Claude, dan Google Flow, lalu memeriksa setiap hasil AI sebelum tayang. Sebelumnya magang humas di BAPPEDA Provinsi Lampung: <b>menulis naskah dan caption dengan ChatGPT, menyunting konten publikasi, serta tampil sebagai talent</b>. Lulusan S1 Informatika.
-            </p>
-            <div className="hero-cta">
-              <a className="btn bg-sun text-ink hover:bg-white" href="#konten-ai">Lihat karya konten <ArrowDown size={18} aria-hidden="true" /></a>
-              <a className="btn btn-ghost" href={asset('assets/CV_M_Adhe_Akbar_ATS.pdf')} download="CV_M_Adhe_Akbar_ATS.pdf"><Download size={18} aria-hidden="true" /> Unduh CV</a>
-            </div>
+      <div className="wrap hero-grid">
+        <div className="identity">
+          <p className="eyebrow"><MapPin size={16} aria-hidden="true" /> Bandar Lampung</p>
+          <h1 id="hero-judul">M. Adhe <span>Akbar<svg viewBox="0 0 230 19" aria-hidden="true" preserveAspectRatio="none">
+            <path pathLength="1" d="M4 14 Q105 -3 225 10" />
+          </svg></span></h1>
+          <p className="degree">S.Kom. &nbsp; / &nbsp; Informatika</p>
+        </div>
+        <figure className="portrait">
+          <Img photo={PORTRAIT} sizes="(min-width: 56rem) 27rem, (min-width: 42rem) 34vw, 15rem" eager />
+          <a className="project-flag" href="#belajar-skd">
+            <img src={asset('assets/skd-beranda.png')} alt="" width="1440" height="920" />
+            <span>Project unggulan<b>Belajar SKD CPNS</b></span>
+            <ArrowDownRight aria-hidden="true" />
+          </a>
+        </figure>
+        <div className="hero-body">
+          <div aria-live="polite">
+            <p className="hero-claim" key={lens}>{view.statement}</p>
           </div>
-          <figure className="portrait">
-            <Img photo={PORTRAIT} sizes="(min-width: 60rem) 34rem, min(31rem, calc(100vw - 2.5rem))" eager />
-          </figure>
+          <PillSwitch label="Fokus profil" options={OPTIONS} value={lens} onChange={select} />
+          <div className="hero-cta">
+            <a className="btn btn-ink" href={lens === 'all' ? '#belajar-skd' : view.target}>
+              {lens === 'all' || lens === 'data' ? 'Project unggulan' : 'Lihat pengalaman'} <ArrowDownRight size={19} aria-hidden="true" />
+            </a>
+            <a className="btn btn-line" href={asset('assets/CV_M_Adhe_Akbar_ATS.pdf')} download="CV_M_Adhe_Akbar_ATS.pdf"><Download size={18} aria-hidden="true" /> Unduh CV</a>
+          </div>
         </div>
       </div>
-      <div className="wrap proofs">
-        {PROOFS.map(({ href, key, title, text }) => (
-          <a key={title} href={href} className="proof">
-            <span className="proof-key">{key}</span>
-            <span><strong>{title}</strong><span className="meta block">{text}</span></span>
-          </a>
-        ))}
+      <div className="wrap">
+        <div className="proofs" key={lens}>
+          {view.metrics.map(id => {
+            const [value, label, href] = METRICS[id];
+            return <a key={id} href={href}><strong>{value}</strong>{label}</a>;
+          })}
+        </div>
       </div>
     </section>
   );

@@ -9,9 +9,13 @@ export function useReveal() {
     let armed = false;
     const observer = new IntersectionObserver(
       (entries) => {
+        let stagger = 0;
         for (const { target, isIntersecting, boundingClientRect } of entries) {
           // Elemen di atas viewport (lompat lewat anchor) langsung ditampilkan.
           if (!isIntersecting && boundingClientRect.bottom >= 0) continue;
+          if (isIntersecting && target instanceof HTMLElement) {
+            target.style.setProperty('--stagger', String(Math.min(stagger++, 3)));
+          }
           target.setAttribute('data-shown', '');
           observer.unobserve(target);
         }
