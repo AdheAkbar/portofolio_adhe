@@ -18,7 +18,7 @@ server = http.server.ThreadingHTTPServer(('127.0.0.1', 0), functools.partial(Qui
 threading.Thread(target=server.serve_forever, daemon=True).start()
 URL = f'http://127.0.0.1:{server.server_port}/'
 WIDTHS = [(320, 640), (360, 800), (390, 844), (768, 1024), (1024, 768), (1440, 900)]
-MAIN = ['belajar-skd', 'profil', 'pengalaman', 'github-showcase', 'konten-ai', 'pendidikan', 'kontak']
+MAIN = ['profil', 'pengalaman', 'github-showcase', 'konten-ai', 'pendidikan', 'kontak']
 
 
 def open_page(browser, width, height, **context):
@@ -128,7 +128,8 @@ def check_toc_keyboard(page):
     button.focus()
     page.keyboard.press('Enter')
     expect(page.locator('#daftar-isi')).to_be_visible()
-    assert page.locator('#daftar-isi a').count() == 20
+    assert page.locator('#daftar-isi a').count() == 19
+    expect(page.locator('header a[href="#belajar-skd"]')).to_have_count(0)
     assert page.locator('#daftar-isi a').evaluate_all('links => links.every(a => document.querySelectorAll(a.hash).length === 1)')
     page.keyboard.press('Tab')
     assert page.evaluate('!!document.activeElement.closest("#daftar-isi")')

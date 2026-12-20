@@ -9,7 +9,6 @@ export interface SectionMeta { id: string; nav: string; main?: boolean }
 /** Urutan cerita. Id sama dengan anchor versi lama agar tautan yang beredar tetap berfungsi. */
 export const SECTIONS: SectionMeta[] = [
   { id: 'hero', nav: 'Beranda' },
-  { id: 'belajar-skd', nav: 'CPNS', main: true },
   { id: 'profil', nav: 'Profil', main: true },
   { id: 'ringkasan', nav: 'Ringkasan' },
   { id: 'hybrid-skillset', nav: 'Perangkat dan teknologi' },

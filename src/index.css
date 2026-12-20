@@ -118,7 +118,6 @@
     display: grid; place-items: center; margin-right: .65rem; width: 2.2rem; height: 2.2rem; color: white;
     background: var(--color-blue); font-size: 1.4rem; font-weight: 800; border-radius: 50% 50% 8% 50%;
   }
-  .nav-link[href='#belajar-skd']::before { content: ''; width: .45rem; height: .45rem; margin-right: .35rem; background: var(--color-blue); border-radius: 50%; }
   .hero { background: var(--color-canvas); overflow: clip; }
   .hero-grid { display: grid; grid-template-columns: minmax(0, 1fr); padding-block: 2rem; gap: 1.6rem; }
   .eyebrow, .chapter { text-transform: uppercase; letter-spacing: .12em; font-weight: 750; color: #1d4ed8; font-size: .8rem; }
